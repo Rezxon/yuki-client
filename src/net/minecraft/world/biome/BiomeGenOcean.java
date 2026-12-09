@@ -1,0 +1,22 @@
+package net.minecraft.world.biome;
+
+import java.util.Random;
+import net.minecraft.block.Block;
+import net.minecraft.world.World;
+
+public class BiomeGenOcean extends BiomeGenBase {
+   public BiomeGenOcean(int par1) {
+      super(par1);
+      this.spawnableCreatureList.clear();
+   }
+
+   @Override
+   public BiomeGenBase.TempCategory getTempCategory() {
+      return BiomeGenBase.TempCategory.OCEAN;
+   }
+
+   @Override
+   public void genTerrainBlocks(World var1, Random var2, Block[] var3, byte[] var4, int var5, int var6, double var7) {
+      super.genTerrainBlocks(var1, var2, var3, var4, var5, var6, var7);
+   }
+}

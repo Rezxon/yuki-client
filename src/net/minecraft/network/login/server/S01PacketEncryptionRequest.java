@@ -1,0 +1,59 @@
+package net.minecraft.network.login.server;
+
+import java.io.IOException;
+import java.security.PublicKey;
+import net.minecraft.network.INetHandler;
+import net.minecraft.network.Packet;
+import net.minecraft.network.PacketBuffer;
+import net.minecraft.network.login.INetHandlerLoginClient;
+import net.minecraft.util.CryptManager;
+
+public class S01PacketEncryptionRequest extends Packet {
+   private String hashedServerId;
+   private PublicKey publicKey;
+   private byte[] field_149611_c;
+
+   public S01PacketEncryptionRequest() {
+   }
+
+   public S01PacketEncryptionRequest(String par1, PublicKey par2, byte[] par3) {
+      this.hashedServerId = par1;
+      this.publicKey = par2;
+      this.field_149611_c = par3;
+   }
+
+   @Override
+   public void readPacketData(PacketBuffer data) throws IOException {
+      this.hashedServerId = data.readStringFromBuffer(20);
+      this.publicKey = CryptManager.decodePublicKey(readBlob(data));
+      this.field_149611_c = readBlob(data);
+   }
+
+   @Override
+   public void writePacketData(PacketBuffer data) throws IOException {
+      data.writeStringToBuffer(this.hashedServerId);
+      writeBlob(data, this.publicKey.getEncoded());
+      writeBlob(data, this.field_149611_c);
+   }
+
+   public void processPacket(INetHandlerLoginClient handler) {
+      handler.handleEncryptionRequest(this);
+   }
+
+   public String func_149609_c() {
+      return this.hashedServerId;
+   }
+
+   public PublicKey func_149608_d() {
+      return this.publicKey;
+   }
+
+   public byte[] func_149607_e() {
+      return this.field_149611_c;
+   }
+
+   @Override
+   public void processPacket(INetHandler handler) {
+      this.processPacket((INetHandlerLoginClient)handler);
+   }
+}

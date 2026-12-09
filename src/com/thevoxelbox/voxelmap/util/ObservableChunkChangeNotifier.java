@@ -1,0 +1,13 @@
+package com.thevoxelbox.voxelmap.util;
+
+import com.thevoxelbox.voxelmap.interfaces.IObservableChunkChangeNotifier;
+import java.util.Observable;
+import net.minecraft.world.chunk.Chunk;
+
+public class ObservableChunkChangeNotifier extends Observable implements IObservableChunkChangeNotifier {
+   @Override
+   public void chunkChanged(Chunk chunk) {
+      this.setChanged();
+      this.notifyObservers(chunk);
+   }
+}

@@ -1,0 +1,44 @@
+field	llIIIIlIlIIIllIllIIIIllII	IlIlllIIIIllIllllIllIIlIl	F	newHeight	source:RadioElement
+method	llIIIIlIlIIIllIllIIIIllII	lIIIIllIIlIlIllIIIlIllIlI	()V	updateElementSize	source:RadioElement
+method	lIlIIllIIIlllIIllIIlIIllI	lIIIIlIIllIIlIIlIIIlIIllI	(LIlIIIIlllIIIlIIllllIIIlll;)Z	hasSettings	source:ModuleListElement
+method	lIlIIllIIIlllIIllIIlIIllI	lIIIIIIIIIlIllIIllIlIIlIl	(LIlIIIIlllIIIlIIllllIIIlll;)V	handleModuleMouseClick	source:ModuleListElement
+field	IlIlIIIlllIlIllIlIIIlllIl	IlllIllIlIIIIlIIlIIllIIIl	Z	interacting	source:SliderElement
+method	lIIIllIIIllIlllllIIlIllII	IIIIIlIllIllIlIIllIIlIllI	()LIllIIlIIlIIIIlIlIlIIlIlIl;	getDefaultResourcePack	source:Config
+method	lIIlIlllIIIIlIIIllIlIIIII	lIIIIlIIllIIlIIlIIIlIIllI	(Ljava/lang/Object;)LlIIlIlllIIIIlIIIllIlIIIII;	setDefaultValue	source:Setting
+field	lIlIIIlIIIlllllllllllIlIl	IIIlllIIIllIllIlIIIIIIlII	I	widthElements	source:MessagesElement
+field	lIIlIlIIlIlIlIIlIlIlllIIl	IlIlllIIIIllIllllIllIIlIl	Z	allMenusClosed	source:CBModulesGui
+method	lIIlIlIIlIlIlIIlIlIlllIIl	lIIIIlIIllIIlIIlIIIlIIllI	(I)V	setFocusedElement	source:CBModulesGui
+method	lIIlIlIIlIlIlIIlIlIlllIIl	lIIIIlIIllIIlIIlIIIlIIllI	(LlllIllIllIlIllIlIIllllIIl;ZI)V	setFocusedElement	source:CBModulesGui
+method	IlIIlIIlIllIIIIllIIllIlIl	lIIIIlIIllIIlIIlIIIlIIllI	(F)V	inOutFade	source:AbstractFade
+method	IlIIlIIlIllIIIIllIIllIlIl	lIIIIlIIllIIlIIlIIIlIIllI	(Z)F	inOutFade	source:AbstractFade
+field	IIllIllIlIIlllllIlIIIlIll	IlllIllIlIIIIlIIlIIllIIIl	I	optionValueIndex	source:ChoiceElement
+field	IIllIllIlIIlllllIlIIIlIll	IlIlllIIIIllIllllIllIIlIl	F	animationSpeed	source:ChoiceElement
+field	llIIllllIlIlIllIlIllIlIlI	IIIIllIlIIIllIlllIlllllIl	Z	showTitleBar	source:Alert
+field	llIIllllIlIlIllIlIllIlIlI	IlIlIIIlllIIIlIlllIlIllIl	F	lastHeight	source:Alert
+field	llIIllllIlIlIllIlIllIlIlI	IIIllIllIlIlllllllIlIlIII	F	height	source:Alert
+method	llIIllllIlIlIllIlIllIlIlI	lIIIIlIIllIIlIIlIIIlIIllI	(Ljava/lang/String;)V	showTitleBar	source:Alert
+method	llIIllllIlIlIllIlIllIlIlI	lIIIIlIIllIIlIIlIIIlIIllI	(Z)V	showTitleBar	source:Alert
+method	llIIllllIlIlIllIlIllIlIlI	IIIllIllIlIlllllllIlIlIII	()F	getLastHeight	source:Alert
+method	llIIllllIlIlIllIlIllIlIlI	IllIIIIIIIlIlIllllIIllIII	()F	getMaxHeight	source:Alert
+field	IllIlIIIIlIlllIlllllllIIl	IlllIllIlIIIIlIIlIIllIIIl	I	optionValueIndex	source:ToggleElement
+field	IllIlIIIIlIlllIlllllllIIl	IlIlllIIIIllIllllIllIIlIl	F	animationSpeed	source:ToggleElement
+method	IlIIllIlIlIIIllIllIIlIIII	lIIIIlIIllIIlIIlIIIlIIllI	(Ljava/lang/Object;)Ljava/lang/Object;	setValue	source:HorizontalSliderElement
+field	IllllllIllllIIlllIllllllI	IlllIllIlIIIIlIIlIIllIIIl	Z	switched	source:ColorFade
+method	IllllllIllllIIlllIllllllI	lIIIIIIIIIlIllIIllIlIIlIl	(Z)Ljava/awt/Color;	get	source:ColorFade
+method	llIlllIIllIlllIlIlIlIIIll	lIIIIIIIIIlIllIIllIlIIlIl	()V	updateTime	source:CooldownRenderer
+field	IlIlIIIlllIIIlIlllIlIllIl	lIllIlIIlIlIlIIlIIIlIIllI	J	lastUpdate	source:Cosmetic
+method	IIIllllIlIIlIIIlIlIlllIII	lIIIIIIIIIlIllIIllIlIIlIl	()V	applyDefaultColor	source:ModulePreviewElement
+field	IIIlIIllllIIllllllIlIIIll	lIIIIlIIllIIlIIlIIIlIIllI	Ljava/util/List;	boundingBoxes	source:Decencies CollisionEvent
+field	IIIlIIllllIIllllllIlIIIll	lIIIIIIIIIlIllIIllIlIIlIl	D	x	source:Decencies CollisionEvent
+field	IIIlIIllllIIllllllIlIIIll	IlllIIIlIlllIllIlIIlllIlI	D	y	source:Decencies CollisionEvent
+field	IIIlIIllllIIllllllIlIIIll	IIIIllIlIIIllIlllIlllllIl	D	z	source:Decencies CollisionEvent
+method	IIIlIIllllIIllllllIlIIIll	lIIIIIIIIIlIllIIllIlIIlIl	()Ljava/util/List;	getBoundingBoxes	source:Decencies CollisionEvent
+method	IIIlIIllllIIllllllIlIIIll	IlllIIIlIlllIllIlIIlllIlI	()D	getX	source:Decencies CollisionEvent
+method	IIIlIIllllIIllllllIlIIIll	IIIIllIlIIIllIlllIlllllIl	()D	getY	source:Decencies CollisionEvent
+method	IIIlIIllllIIllllllIlIIIll	IIIIllIIllIIIIllIllIIIlIl	()D	getZ	source:Decencies CollisionEvent
+field	lIIIIlIIllIIlIIlIIIlIIllI	IlIIlIIIIlIIIIllllIIlIllI	LllllIIllIIlIIllIIIllIlIlI;	moduleManager	corrected: type is ModuleManager (matcher paired it with Decencies voiceChatManager)
+method	lIIIIlIIllIIlIIlIIIlIIllI	IIIIllIIllIIIIllIllIIIlIl	()LllllIIllIIlIIllIIIllIlIlI;	getModuleManager	corrected: returns ModuleManager (matcher paired it with Decencies getVoiceChatManager)
+method	lIIIllIllIllIlllIlIIlIlII	lIIIIlIIllIIlIIlIIIlIIllI	()LIIIIIIllIIlIIlIllIIllIIII;	getTimer	corrected: returns Minecraft.timer (matcher paired it with vanilla getTwitchStream, removed in this fork)
+method	IIlIIllIlllIllllIlIllllII	lIIIIlIIllIIlIIlIIIlIIllI	(LlIIlIIllIIIIIlIllIIIIllII;)V	onCollision	corrected: empty CollisionEvent listener (matcher paired it with handleRemoveWaypoint)
+method	lIlIlIlIlIllllIlllIIIlIlI	lIIIIlIIllIIlIIlIIIlIIllI	(LllIIIIllIlIIllIIIIIIIlIlI;)Z	isTooltipPartShown	source:reads the item NBT "hidden" compound for a TooltipPart
+field	IlIIllIIIlllIIIIlIIIIlIll	lIIIIllIIlIlIllIIIlIllIlI	LlIIIIIIlIIllllllIIIlIlIIl;	resizeCorner	corrected: Decencies calls it unknown; holds the ResizeCorner being dragged

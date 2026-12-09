@@ -1,0 +1,869 @@
+MEMBER v3 over v4 lIIIIllllIlIIIIllIllIIlIl.IlIlIIIlllIIIlIlllIlIllIl:F rotateAngleX (vanilla pass said rotateAngleZ)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.lIllIlIlllIIlIIllIIlIIlII:I addedVertices (vanilla pass said bufferSize)
+MEMBER v3 over v4 lllIlllIlIllIIlIlIIIlIIII.lIIIIIIIIIlIllIIllIlIIlIl:Z rotated (vanilla pass said useAnisotropicFiltering)
+MEMBER v3 over v4 IlllIIIllIlIIlIllIIlIlllI.IlIIlllIIlIlIIIlIlllllIll:Z persistenceRequired (vanilla pass said canPickUpLoot)
+MEMBER v3 over v4 IIlllIIIIIIlllIllIlIlIlII.IlllIIIlIlllIllIlIIlllIlI:LIIllIIlIllIIlllIlIllIIIlI; locationCape (vanilla pass said locationSkin)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.IlIlIIIlllIIIlIlllIlIllIl:Z isDrawing (vanilla pass said isColorDisabled)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.lIIIIlllIIlIlllllIlIllIII:J debugUpdateTime (vanilla pass said prevFrameTime)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.IllIllIIIlIIlllIIIllIllII:I anisotropicFilteringMax (vanilla pass said GL_FRAGMENT_SHADER)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.lIIlIIllIIIIIlIllIIIIllII:Z shadersSupported (vanilla pass said openGL14)
+MEMBER v3 over v4 lllIlIIIIlIIlIlIIlIlIlIll.IlIllllIIIlIllllIIIIIllII:LlllIlIIIIlIIlIlIIlIlIlIll; STREAM_SEND_METADATA (vanilla pass said RENDER_CLOUDS)
+MEMBER v3 over v4 lllIIllIllIllIIIIIlIlIlII.lIIlIIllIIIIIlIllIIIIllII:I chunkIndex (vanilla pass said posZClip)
+MEMBER v3 over v4 lllIlllIlIllIIlIlIIIlIIII.IlIlIIIlllIIIlIlllIlIllIl:I height (vanilla pass said originX)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.IlllIIlllIIIIllIIllllIlIl:J systemTime (vanilla pass said debugCrashKeyPressTime)
+MEMBER v3 over v4 lIlIIIIlllIlIIllIIIlllIll.llIlIIIlIIIIlIlllIlIIIIll:Z bidiFlag (vanilla pass said unicodeFlag)
+MEMBER v3 over v4 lIIIIllIlIIllIlIIIlllIlIl.IlllIIlllIIIIllIIllllIlIl:[LlllIIllIllIllIIIIIlIlIlII; worldRenderers (vanilla pass said sortedWorldRenderers)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.IIIIllIlIIIllIlllIlllllIl:D zOffset (vanilla pass said xOffset)
+MEMBER v3 over v4 lIIIIllIlIIllIlIIIlllIlIl.IIIIllIIllIIIIllIllIIIlIl:I glRenderListBase (vanilla pass said renderChunksWide)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.IllIlIIIIlllIIllIIlllIIlI:Z field_153215_z (vanilla pass said anisotropicFilteringSupported)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.IllIlIlIllllIlIIllllIIlll:Z openGL14 (vanilla pass said field_153211_u)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.IllIlIlIllllIlIIllllIIlll:Ljava/lang/String; serverName (vanilla pass said launchedVersion)
+MEMBER v3 over v4 IllIllIllIllllIllllIlIlll.llllIIllIIlIIllIIIllIlIlI:LllllIIllllIllIlllllIIlIlI; field_71161_cj (vanilla pass said field_71160_ci)
+MEMBER v3 over v4 IllIllIllIllllIllllIlIlll.llIIlllIIIIlllIllIlIlllIl:F timeInPortal (vanilla pass said prevTimeInPortal)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.lIIlIlIIlIlIlIIlIlIlllIIl:I joinPlayerCounter (vanilla pass said rightClickDelayTimer)
+MEMBER v3 over v4 lllIIllIllIllIIIIIlIlIlII.IlIlllIIIIllIllllIllIIlIl:I posZMinus (vanilla pass said posYMinus)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.lIIIIIllllIIIIlIlIIIIlIlI:D textureV (vanilla pass said textureU)
+MEMBER v3 over v4 lIIIllIIllllIIIlllIlIlIll.lIIlIlIllIIlIIIlIIIlllIII:Ljava/util/Queue; outboundPacketsQueue (vanilla pass said receivedPacketsQueue)
+MEMBER v3 over v4 lIIIllIIllllIIIlllIlIlIll.llIIlllIIIIlllIllIlIlllIl:Ljava/util/Queue; receivedPacketsQueue (vanilla pass said outboundPacketsQueue)
+MEMBER v3 over v4 lIIllIlIIlIIlllllIlIIllIl.IIIllIllIlIlllllllIlIlIII:Ljava/util/List; timestampList (vanilla pass said sectionList)
+MEMBER v3 over v4 lIIIllIIllllIIIlllIlIlIll.IIIIllIlIIIllIlllIlllllIl:Lio/netty/util/AttributeKey; attrKeyReceivable (vanilla pass said attrKeyConnectionState)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.IllIlIlIllllIlIIllllIIlll:I bufferSize (vanilla pass said drawMode)
+MEMBER v3 over v4 IIIlllllIlIIllIIIlIlIIIll.lIlIlIllIIIIIIIIllllIIllI:I debugViewDirection (vanilla pass said rendererUpdateCount)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.IlIIlllIlIIIlIIIlIlIlIlIl:Z jvm64bit (vanilla pass said integratedServerIsRunning)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.IIIlllIIIllIllIlIIIIIIlII:Z framebufferSupported (vanilla pass said field_153214_y)
+MEMBER v3 over v4 llIIlIllIllllIlIllIlIlIII.IllIllIIIlIIlllIIIllIllII:Ljava/util/List; buttonList (vanilla pass said labelList)
+MEMBER v3 over v4 IlllIIIllIlIIlIllIIlIlllI.IlllIIllllllllIlIlIlllllI:LlIIllIlIIlIIllIIlIIIIIllI; leashedToEntity (vanilla pass said currentTarget)
+MEMBER v3 over v4 IllIllIllIllllIllllIlIlll.lIIlIlIllIIlIIIlIIIlllIII:F prevTimeInPortal (vanilla pass said timeInPortal)
+MEMBER v3 over v4 IlIIIllllIlllllIIlIlllllI.lIIIIllIIlIlIllIIIlIllIlI:F damageVsEntity (vanilla pass said efficiencyOnProperMaterial)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.lIllIllIlIIllIllIlIlIIlIl:Z hasNormals (vanilla pass said hasColor)
+MEMBER v3 over v4 lIIIllIIllllIIIlllIlIlIll.IlllIIIlIlllIllIlIIlllIlI:Lorg/apache/logging/log4j/Marker; logMarkerNetwork (vanilla pass said logMarkerStat)
+MEMBER v3 over v4 lIIllIlIIlIIlllllIlIIllIl.IlIlIIIlllIIIlIlllIlIllIl:Ljava/util/List; sectionList (vanilla pass said timestampList)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.IlIIlIIIIlIIIIllllIIlIllI:Z field_153211_u (vanilla pass said field_153215_z)
+MEMBER v3 over v4 IlllIIIllIlIIlIllIIlIlllI.IllIIIIIIIlIlIllllIIllIII:LIIlllllIlllIlllllllIlllll; tasks (vanilla pass said targetTasks)
+MEMBER v3 over v4 lllIIllIllIllIIIIIlIlIlII.lIIIIllIIlIlIllIIIlIllIlI:I posXMinus (vanilla pass said posZMinus)
+MEMBER v3 over v4 llIIlIIlIIIIIIlIIllllllIl.lIllIlIlllIIlIIllIIlIIlII:LllIIlIIlIIIIIIlIIllllllIl; DonkeyKong (vanilla pass said Skeleton)
+MEMBER v3 over v4 llIIlIllIllllIlIllIlIlIII.IlIIlIIIIlIIIIllllIIlIllI:Ljava/util/List; labelList (vanilla pass said buttonList)
+MEMBER v3 over v4 lllIIllIllIllIIIIIlIlIlII.IlllIllIlIIIIlIIlIIllIIIl:I posYMinus (vanilla pass said posY)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.IIIlIIlIlIIIlllIIlIllllll:Z field_153214_y (vanilla pass said field_153213_x)
+MEMBER v3 over v4 IllllllllIIlIlIIIlllIlIII.IlIlIIIlllIIIlIlllIlIllIl:LIllllllllIIlIlIIIlllIlIII; SIZE_6 (vanilla pass said SIZE_5)
+MEMBER v3 over v4 IllIllIllIllllIllllIlIlll.IlIllIllllIIIlIIIllIIIllI:LllllIIllllIllIlllllIIlIlI; field_71160_ci (vanilla pass said field_71162_ch)
+MEMBER v3 over v4 IlllIIIllIlIIlIllIIlIlllI.IllIIIIIIlIlIlllllllIIllI:Z canPickUpLoot (vanilla pass said persistenceRequired)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.llIIlllIIIIlllIllIlIlllIl:I field_153205_l (vanilla pass said field_153204_k)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.IllIllIIIlIIlllIIIllIllII:I color (vanilla pass said brightness)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.IlIlllIIIIlIllIlllIlIIIll:Ljava/lang/String; launchedVersion (vanilla pass said serverName)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.llIlIIIllIIIIlllIlIIIIIlI:I field_153212_w (vanilla pass said field_153206_m)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.IIlIIllIIIllllIIlllIllIIl:J prevFrameTime (vanilla pass said debugUpdateTime)
+MEMBER v3 over v4 lllIIllIllIllIIIIIlIlIlII.lIIlIlIllIIlIIIlIIIlllIII:I posYClip (vanilla pass said posXMinus)
+MEMBER v3 over v4 lIlIIIIlllIlIIllIIIlllIll.lllIIIIIlIllIlIIIllllllII:F posY (vanilla pass said posX)
+MEMBER v3 over v4 IllIllIllIllllIllllIlIlll.IllIIIIIllllIlllIIlIIllIl:LllllIIllllIllIlllllIIlIlI; field_71162_ch (vanilla pass said field_71161_cj)
+MEMBER v3 over v4 IlllIIIllIlIIlIllIIlIlllI.lIIIIllIIlIlIllIIIlIllIlI:LIIlllllIlllIlllllllIlllll; targetTasks (vanilla pass said tasks)
+MEMBER v3 over v4 lIIIIllIlIIllIlIIIlllIlIl.IllIIlIIlllllIllIIIlllIII:LIIllIIlIllIIlllIlIllIIIlI; locationEndSkyPng (vanilla pass said locationCloudsPng)
+MEMBER v3 over v4 llIIlIIlIIIIIIlIIllllllIl.llIlIIIllIIIIlllIlIIIIIlI:LllIIlIIlIIIIIIlIIllllllIl; Skeleton (vanilla pass said BurningSkull)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.IlIIlIIIIlIIIIllllIIlIllI:Z hasColor (vanilla pass said hasNormals)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.IllIlIIIIlllIIllIIlllIIlI:I normal (vanilla pass said addedVertices)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.IIIIIIlIlIlIllllllIlllIlI:I brightness (vanilla pass said vertexCount)
+MEMBER v3 over v4 lIIIIllllIlIIIIllIllIIlIl.lllIIIIIlIllIlIIIllllllII:F offsetZ (vanilla pass said offsetX)
+MEMBER v3 over v4 lIIIllIIllllIIIlllIlIlIll.lIIIIlIIllIIlIIlIIIlIIllI:Lorg/apache/logging/log4j/Marker; logMarkerPackets (vanilla pass said logMarkerNetwork)
+MEMBER v3 over v4 lIIIIllllIlIIIIllIllIIlIl.IlllIllIlIIIIlIIlIIllIIIl:Z showModel (vanilla pass said mirror)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.lIllIlIlllIIlIIllIIlIIlII:Z field_153213_x (vanilla pass said framebufferSupported)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.lllIIIIIlIllIlIIIllllllII:D textureU (vanilla pass said textureV)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.lIIlIlIllIIlIIIlIIIlllIII:I field_153206_m (vanilla pass said field_153205_l)
+MEMBER v3 over v4 lIIIIllIlIIllIlIIIlllIlIl.lIlIlIIIlIIllllllllIIlllI:I renderEntitiesStartupCounter (vanilla pass said maxBlockX)
+MEMBER v3 over v4 lIIIIllllIlIIIIllIllIIlIl.IllIIIIIIIlIlIllllIIllIII:F rotateAngleZ (vanilla pass said rotateAngleY)
+MEMBER v3 over v4 IIlllllIllIlIIIIlIIIlllII.IllIIIIIIlIlIlllllllIIllI:Z isShaking (vanilla pass said isWet)
+MEMBER v3 over v4 lIIIIllllIlIIIIllIllIIlIl.IlIlllIIIIllIllllIllIIlIl:Z isHidden (vanilla pass said showModel)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.IIlIlllIllIlIlIIIIIlllIll:I serverPort (vanilla pass said joinPlayerCounter)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.lIlIlIllIIIIIIIIllllIIllI:Z refreshTexturePacksScheduled (vanilla pass said inGameHasFocus)
+MEMBER v3 over v4 lIIIllIIllllIIIlllIlIlIll.IIIIllIIllIIIIllIllIIIlIl:Lio/netty/util/AttributeKey; attrKeySendable (vanilla pass said attrKeyReceivable)
+MEMBER v3 over v4 lIIIllIIllllIIIlllIlIlIll.IlIlIIIlllIIIlIlllIlIllIl:Lio/netty/util/AttributeKey; attrKeyConnectionState (vanilla pass said attrKeySendable)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.IIIlIIllllIIllllllIlIIIll:I vertexCount (vanilla pass said rawBufferIndex)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.IllIIlIIlllllIllIIIlllIII:I rightClickDelayTimer (vanilla pass said serverPort)
+MEMBER v3 over v4 IlIIIllllIlllllIIlIlllllI.IllIIIIIIIlIlIllllIIllIII:F efficiencyOnProperMaterial (vanilla pass said damageVsEntity)
+MEMBER v3 over v4 IlllIIIllIlIIlIllIIlIlllI.lIllIllIIlIlIIIIllIllllll:LlIIllIlIIlIIllIIlIIIIIllI; currentTarget (vanilla pass said leashedToEntity)
+MEMBER v3 over v4 lIIIIllIlIIllIlIIIlllIlIl.lIIIIlllIIlIlllllIlIllIII:I cloudTickCounter (vanilla pass said glRenderListBase)
+MEMBER v3 over v4 lllIlIIIIlIIlIlIIlIlIlIll.llIlIIIllIIIIlllIlIIIIIlI:LlllIlIIIIlIIlIlIIlIlIlIll; ENABLE_VSYNC (vanilla pass said FBO_ENABLE)
+MEMBER v3 over v4 lllIIllIllIllIIIIIlIlIlII.IllIIlIIlllllIllIIIlllIII:I bytesDrawn (vanilla pass said chunkIndex)
+MEMBER v3 over v4 lIIIIllllIlIIIIllIllIIlIl.IIIllIllIlIlllllllIlIlIII:F rotateAngleY (vanilla pass said rotateAngleX)
+MEMBER v3 over v4 IIIlIlIIllllIlllllllIIlll.IlIlIIIlllIIIlIlllIlIllIl:[LIIIlIlIIllllIlllllllIIlll; $VALUES (vanilla pass said BY_ID)
+MEMBER v3 over v4 lIIIIllIlIIllIlIIIlllIlIl.lIlIlIllIIIIIIIIllllIIllI:[LlllIIllIllIllIIIIIlIlIlII; sortedWorldRenderers (vanilla pass said worldRenderers)
+MEMBER v3 over v4 lllIIlIlllIIlIIIIllIIlIlI.lllIlIIIllIIlIIlIlIllIIlI:Z wasSneaking (vanilla pass said wasSprinting)
+MEMBER v3 over v4 lIIIIllllIlIIIIllIllIIlIl.llIlIIIlIIIIlIlllIlIIIIll:F offsetX (vanilla pass said offsetZ)
+MEMBER v3 over v4 lIllIIlIIIIlIIllllIllllll.llIlIIIllIIIIlllIlIIIIIlI:I rawBufferIndex (vanilla pass said color)
+MEMBER v3 over v4 IIlIlIIIlIllIlllllllIlllI.IIIIIIlIlIlIllllllIlllIlI:Z anisotropicFilteringSupported (vanilla pass said shadersSupported)
+MEMBER v3 over v4 lIIIIllllIlIIIIllIllIIlIl.lIIlIlIllIIlIIIlIIIlllIII:Ljava/util/List; childModels (vanilla pass said cubeList)
+MEMBER v3 over v4 IIlIIllIIIllllllIlIIlllll.lIIIIIIIIIlIllIIllIlIIlIl(LIIlIIllIIIllllllIlIIlllll;)LIIIIIlllllIIlIllIlIlIlIll; access$100 (vanilla pass said access$200)
+MEMBER v3 over v4 lIIIllIllIlIlIIIIIlIIlllI.IlllIIIlIlllIllIlIIlllIlI()LlIIIIllllIIllIlIIIIllIllI; access$000 (vanilla pass said access$200)
+MEMBER v3 over v4 IlllIIIllIlIIlIllIIlIlllI.llllIIllllllIlIIlIlIIIllI()Z canPickUpLoot (vanilla pass said isNoDespawnRequired)
+MEMBER v3 over v4 IlIIIlllIIIlIlIlllIIlllII.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIlllIIIlIlIlllIIlllII;IILlIIlllIIIlIllllllIlIlIIII;)V access$1200 (vanilla pass said access$1800)
+MEMBER v3 over v4 lIIIlllIlIIIlIlIllIllIlll.IllIIIIIIIlIlIllllIIllIII()Lorg/apache/logging/log4j/Logger; access$300 (vanilla pass said access$500)
+MEMBER v3 over v4 lIIIlIllIIIlIIIIllIllIIIl.IIIIllIIllIIIIllIllIIIlIl()V updateWeather (vanilla pass said sendQuittingDisconnectingPacket)
+MEMBER v3 over v4 IIIIlIIIllIllllIIlIIIlIII.IIIIllIlIIIllIlllIlllllIl(LIIIIlIIIllIllllIIlIIIlIII;)LllIIlIllIllllIlIllIlIlIII; access$300 (vanilla pass said access$200)
+MEMBER v3 over v4 lIlIlIlIIlIIIIIlIllIlIlII.lIIIIIIIIIlIllIIllIlIIlIl()LIIllIIlIllIIlllIlIllIIIlI; access$400 (vanilla pass said access$500)
+MEMBER v3 over v4 IlllIIIllIlIIlIllIIlIlllI.IlllllIllIIIllIIIllIllIII()Z isNoDespawnRequired (vanilla pass said canPickUpLoot)
+MEMBER v3 over v4 lIIIllIllIlIlIIIIIlIIlllI.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIlllllllIIIIllIlIllIII;Ljava/util/List;Ljava/util/Random;IIIII)LlllIlIlllIlIIllllllIIIlll; access$200 (vanilla pass said access$000)
+MEMBER v3 over v4 lIlIIlllllIlllllIIIlIIIIl.lIIIIlIIllIIlIIlIIIlIIllI(LlIIllIlIIlIIllIIlIIIIIllI;)V addEntityToTracker (vanilla pass said trackEntity)
+MEMBER v3 over v4 IlIIIlllIIIlIlIlllIIlllII.IlllIIIlIlllIllIlIIlllIlI(LIlIIIlllIIIlIlIlllIIlllII;)LlllllIlllIIIlIIIIIIIIlllI; access$300 (vanilla pass said access$200)
+MEMBER v3 over v4 IlIIIllllIlllllIIlIlllllI.lIIIIIIIIIlIllIIllIlIIlIl()F getEfficiencyOnProperMaterial (vanilla pass said getDamageVsEntity)
+MEMBER v3 over v4 lIlIIIIlllIlIIllIIIlllIll.lIIIIlIIllIIlIIlIIIlIIllI()Z getBidiFlag (vanilla pass said getUnicodeFlag)
+MEMBER v3 over v4 IlIIlllIIIIlllIlIIllllIll.IlllIIIlIlllIllIlIIlllIlI()Lorg/apache/logging/log4j/Logger; access$200 (vanilla pass said access$000)
+MEMBER v3 over v4 lIlIIIllIIlllllllIIlllIlI.lIIIIlIIllIIlIIlIIIlIIllI(LlIlIIIllIIlllllllIIlllIlI;)LlIIlllllIIIIllIIlIllIIIII; access$200 (vanilla pass said access$600)
+MEMBER v3 over v4 lIlIIIllIIlllllllIIlllIlI.IllIIIIIIIlIlIllllIIllIII()Ljava/util/List; access$100 (vanilla pass said access$500)
+MEMBER v3 over v4 IlIIlllIIIIlllIlIIllllIll.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIlllIIIIlllIlIIllllIll;)LlIlIlIlIlIIlIIlIIllIIIIIl; access$400 (vanilla pass said access$200)
+MEMBER v3 over v4 IlIIIlllIIIlIlIlllIIlllII.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIlllIIIlIlIlllIIlllII;IIII)V access$100 (vanilla pass said access$600)
+MEMBER v3 over v4 lIlIIIIlllIlIIllIIIlllIll.lIIIIIIIIIlIllIIllIlIIlIl(Z)V setUnicodeFlag (vanilla pass said setBidiFlag)
+MEMBER v3 over v4 llIIIlIIIIIIlIlIlIllllIll.lIIIIlIIllIIlIIlIIIlIIllI(LllIIIlIIIIIIlIlIlIllllIll;LIlllIIllIIIIllllIlIIllIll;)LIlllIIllIIIIllllIlIIllIll; access$102 (vanilla pass said access$202)
+MEMBER v3 over v4 IIIIlIIlIIllIlIlIlIIIllIl.lIIIIIIIIIlIllIIllIlIIlIl(LllIllllIIIIIIIlllIIIIlIlI;Ljava/util/List;Ljava/util/Random;IIIII)LlllIlIlllIlIIllllllIIIlll; access$100 (vanilla pass said access$000)
+MEMBER v3 over v4 lIlIIIIlllIlIIllIIIlllIll.lIIIIlIIllIIlIIlIIIlIIllI(Z)V setBidiFlag (vanilla pass said setUnicodeFlag)
+MEMBER v3 over v4 IlIllllIllIIIIIllIIlIlIII.lIIIIlIIllIIlIIlIIIlIIllI(LIlIllllIllIIIIIllIIlIlIII;)LlIllllIIIIIIIIlllllIIIIIl; access$100 (vanilla pass said access$500)
+MEMBER v3 over v4 IllIlIIIlllIIlIlIIllllIIl.IlllIllIlIIIIlIIlIIllIIIl()Lorg/apache/logging/log4j/Marker; access$100 (vanilla pass said access$200)
+MEMBER v3 over v4 lIlIIIIlllIlIIllIIIlllIll.lIIIIIIIIIlIllIIllIlIIlIl()Z getUnicodeFlag (vanilla pass said getBidiFlag)
+MEMBER v3 over v4 IlIIIllllIlllllIIlIlllllI.IlllIIIlIlllIllIlIIlllIlI()F getDamageVsEntity (vanilla pass said getEfficiencyOnProperMaterial)
+MEMBER v3 over v4 llIIllIlIlIlIIlIIIIllIIlI.lIIIIIIIIIlIllIIllIlIIlIl(LllIIllIlIlIlIIlIIIIllIIlI;)I access$300 (vanilla pass said access$400)
+MEMBER v3 over v4 lIIIllIllIllIlllIlIIlIlII.IllllIllllIlIIIlIIIllllll()Z isJava64bit (vanilla pass said isIntegratedServerRunning)
+MEMBER v3 over v4 IIlIIllIIIllllllIlIIlllll.IlllIIIlIlllIllIlIIlllIlI(LIIlIIllIIIllllllIlIIlllll;)I access$200 (vanilla pass said access$300)
+MEMBER v3 over v4 IlIIlllIIIIlllIlIIllllIll.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIlllIIIIlllIlIIllllIll;)LIllllIllIIlllllIIlIIllIlI; access$300 (vanilla pass said access$100)
+MEMBER v3 over v4 lIIIlllIlIIIlIlIllIllIlll.lIIIIlIIllIIlIIlIIIlIIllI(LlIIIlllIlIIIlIlIllIllIlll;Z)Z access$002 (vanilla pass said access$202)
+MEMBER v3 over v4 lIlIIIllIIlllllllIIlllIlI.lIIIIIIIIIlIllIIllIlIIlIl(LlIlIIIllIIlllllllIIlllIlI;)LIIIIIllIIlIlIlIIlIlIlIllI; access$300 (vanilla pass said access$700)
+MEMBER v3 over v4 lIlIIlllllIlllllIIIlIIIIl.lIIIIlIIllIIlIIlIIIlIIllI(LlIIllIlIIlIIllIIlIIIIIllI;II)V addEntityToTracker (vanilla pass said trackEntity)
+MEMBER v3 over v4 IIIIlIIlIIllIlIlIlIIIllIl.lIIIIlIIllIIlIIlIIIlIIllI(LllIllllIIIIIIIlllIIIIlIlI;Ljava/util/List;Ljava/util/Random;IIIII)LlllIlIlllIlIIllllllIIIlll; access$000 (vanilla pass said access$100)
+ORDER-INFERRED IIIlIIlIllllIlIIIIlIlIlIl.lIIIIIIIIIlIllIIllIlIIlIl()D -> net/minecraft/dispenser/IBlockSource.getX
+ORDER-INFERRED IIIlIIlIllllIlIIIIlIlIlIl.IlllIIIlIlllIllIlIIlllIlI()D -> net/minecraft/dispenser/IBlockSource.getY
+ORDER-INFERRED IIIlIIlIllllIlIIIIlIlIlIl.IIIIllIlIIIllIlllIlllllIl()D -> net/minecraft/dispenser/IBlockSource.getZ
+ORDER-INFERRED IllIllIllIllllIllllIlIlll.lIIIIIIIIIlIllIIllIlIIlIl(LIllIllIIlIIlIlllIIllIIIlI;)V -> net/minecraft/client/entity/EntityPlayerSP.addChatComponentMessage
+ORDER-INFERRED IllIllIllIllllIllllIlIlll.lIIIIlIIllIIlIIlIIIlIIllI(LIllIllIIlIIlIlllIIllIIIlI;)V -> net/minecraft/client/entity/EntityPlayerSP.addChatMessage
+ORDER-INFERRED IIlIIlIIllIllllllllIllIII.IIIIllIIllIIIIllIllIIIlIl()I -> net/minecraft/inventory/IInventory.getSizeInventory
+ORDER-INFERRED IIlIIlIIllIllllllllIllIII.IllIlIIIIlllIIllIIlllIIlI()I -> net/minecraft/inventory/IInventory.getInventoryStackLimit
+ORDER-INFERRED IIlIIlIIllIllllllllIllIII.lIIlIlIllIIlIIIlIIIlllIII(I)LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/inventory/IInventory.getStackInSlot
+ORDER-INFERRED IIlIIlIIllIllllllllIllIII.IIIlllIIIllIllIlIIIIIIlII(I)LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/inventory/IInventory.getStackInSlotOnClosing
+ORDER-INFERRED IIlIIlIIllIllllllllIllIII.lIllIllIlIIllIllIlIlIIlIl()V -> net/minecraft/inventory/IInventory.markDirty
+ORDER-INFERRED IIlIIlIIllIllllllllIllIII.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/inventory/IInventory.openChest
+ORDER-INFERRED IIlIIlIIllIllllllllIllIII.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/inventory/IInventory.closeChest
+ORDER-INFERRED llIllIllIllllllllIllIlIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockSkull.isOpaqueCube
+ORDER-INFERRED llIllIllIllllllllIllIlIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockSkull.renderAsNormalBlock
+ORDER-INFERRED IlllIllIIIIllIlIlllIIllII.lIIIIlIIllIIlIIlIIIlIIllI()I -> net/minecraft/client/renderer/IconFlipped.getIconWidth
+ORDER-INFERRED IlllIllIIIIllIlIlllIIllII.lIIIIIIIIIlIllIIllIlIIlIl()I -> net/minecraft/client/renderer/IconFlipped.getIconHeight
+ORDER-INFERRED IlllIllIIIIllIlIlllIIllII.lIIIIlIIllIIlIIlIIIlIIllI(D)F -> net/minecraft/client/renderer/IconFlipped.getInterpolatedU
+ORDER-INFERRED IlllIllIIIIllIlIlllIIllII.lIIIIIIIIIlIllIIllIlIIlIl(D)F -> net/minecraft/client/renderer/IconFlipped.getInterpolatedV
+ORDER-INFERRED llIIlIIllIIllIlIIllIIllII.IIIIllIIllIIIIllIllIIIlIl(DDD)V -> net/minecraft/entity/EntityHanging.moveEntity
+ORDER-INFERRED llIIlIIllIIllIlIIllIIllII.IllIIIIIIIlIlIllllIIllIII(DDD)V -> net/minecraft/entity/EntityHanging.addVelocity
+ORDER-INFERRED llIIlIIllIIllIlIIllIIllII.IIIIllIlIIIllIlllIlllllIl()I -> net/minecraft/entity/EntityHanging.getWidthPixels
+ORDER-INFERRED llIIlIIllIIllIlIIllIIllII.IIIIllIIllIIIIllIllIIIlIl()I -> net/minecraft/entity/EntityHanging.getHeightPixels
+ORDER-INFERRED IIlIIIlIIlIIlIlllllIIIlIl.llIlIlIIIIIIIlllIIIllIlll()Ljava/lang/String; -> net/minecraft/entity/passive/EntityOcelot.getHurtSound
+ORDER-INFERRED IIlIIIlIIlIIlIlllllIIIlIl.IllIIIIIIlIlIlllllllIIllI()Ljava/lang/String; -> net/minecraft/entity/passive/EntityOcelot.getDeathSound
+ORDER-INFERRED IlIllIlllllllIlIlllIIlIlI.lIIIIIIIIIlIllIIllIlIIlIl(Ljava/lang/String;)V -> net/minecraft/util/IProgressUpdate.displaySavingString
+ORDER-INFERRED IlIllIlllllllIlIlllIIlIlI.lIIIIlIIllIIlIIlIIIlIIllI(Ljava/lang/String;)V -> net/minecraft/util/IProgressUpdate.resetProgressAndMessage
+ORDER-INFERRED IlIllIlllllllIlIlllIIlIlI.IIIIllIlIIIllIlllIlllllIl(Ljava/lang/String;)V -> net/minecraft/util/IProgressUpdate.displayLoadingString
+ORDER-INFERRED llllIlllIIIIIllllIlIlIIII.lIIIIlIIllIIlIIlIIIlIIllI(III)V -> net/minecraft/realms/RealmsScreen.mouseClicked
+ORDER-INFERRED llllIlllIIIIIllllIlIlIIII.lIIIIIIIIIlIllIIllIlIIlIl(III)V -> net/minecraft/realms/RealmsScreen.mouseReleased
+ORDER-INFERRED IlIIlllIlIIllIlIllIlIllIl.lIIIIIIIIIlIllIIllIlIIlIl(LIllIIIIIllIlIlIIlllIIIIII;)V -> net/minecraft/client/renderer/tileentity/RenderItemFrame.func_147915_b
+ORDER-INFERRED IlIIlllIlIIllIlIllIlIllIl.IlllIIIlIlllIllIlIIlllIlI(LIllIIIIIllIlIlIIlllIIIIII;)V -> net/minecraft/client/renderer/tileentity/RenderItemFrame.renderFrameItemAsBlock
+ORDER-INFERRED IllIIlllIlllIIlIlIIIIIlll.lIIIIlIIllIIlIIlIIIlIIllI(LIIIIIIllIlIIIIlIlllIllllI;LlIlllllIIllIlIlIlllIIIIII;)V -> net/minecraft/world/chunk/storage/IChunkLoader.saveChunk
+ORDER-INFERRED IllIIlllIlllIIlIlIIIIIlll.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;LlIlllllIIllIlIlIlllIIIIII;)V -> net/minecraft/world/chunk/storage/IChunkLoader.saveExtraChunkData
+ORDER-INFERRED IllIIlllIlllIIlIlIIIIIlll.lIIIIIIIIIlIllIIllIlIIlIl()V -> net/minecraft/world/chunk/storage/IChunkLoader.chunkTick
+ORDER-INFERRED IllIIlllIlllIIlIlIIIIIlll.IlllIIIlIlllIllIlIIlllIlI()V -> net/minecraft/world/chunk/storage/IChunkLoader.saveExtraData
+ORDER-INFERRED lllIlIlIlIlIlIIllIllIIIIl.lIIIIlIIllIIlIIlIIIlIIllI(FFFF)V -> net/minecraft/client/shader/ShaderDefault.set
+ORDER-INFERRED lllIlIlIlIlIlIIllIllIIIIl.lIIIIIIIIIlIllIIllIlIIlIl(FFFF)V -> net/minecraft/client/shader/ShaderDefault.func_148092_b
+ORDER-INFERRED IlIlIlllIIllIIllIllllllII.lIIIIIIIIIlIllIIllIlIIlIl()D -> net/minecraft/entity/ai/attributes/IAttributeInstance.getBaseValue
+ORDER-INFERRED IlIlIlllIIllIIllIllllllII.IIIIllIIllIIIIllIllIIIlIl()D -> net/minecraft/entity/ai/attributes/IAttributeInstance.getAttributeValue
+ORDER-INFERRED IlIlIlllIIllIIllIllllllII.lIIIIlIIllIIlIIlIIIlIIllI(LIllIIlIIllIlllIIIIIllllII;)V -> net/minecraft/entity/ai/attributes/IAttributeInstance.applyModifier
+ORDER-INFERRED IlIlIlllIIllIIllIllllllII.lIIIIIIIIIlIllIIllIlIIlIl(LIllIIlIIllIlllIIIIIllllII;)V -> net/minecraft/entity/ai/attributes/IAttributeInstance.removeModifier
+ORDER-INFERRED llIlIllIIlIlIlIlllIIllllI.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/tileentity/TileEntityHopper.openChest
+ORDER-INFERRED llIlIllIIlIlIlIlllIIllllI.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/tileentity/TileEntityHopper.closeChest
+ORDER-INFERRED lIlIlllIIIlIIIIllIIlllIII.lIIIIlIIllIIlIIlIIIlIIllI(Z)Lcom/google/common/collect/BiMap; -> net/minecraft/network/EnumConnectionState.func_150757_a
+ORDER-INFERRED lIlIlllIIIlIIIIllIIlllIII.lIIIIIIIIIlIllIIllIlIIlIl(Z)Lcom/google/common/collect/BiMap; -> net/minecraft/network/EnumConnectionState.func_150754_b
+ORDER-INFERRED IIIIIIIlIlIIIIIIlllllllIl.IIIIllIlIIIllIlllIlllllIl()I -> net/minecraft/entity/EntityLeashKnot.getWidthPixels
+ORDER-INFERRED IIIIIIIlIlIIIIIIlllllllIl.IIIIllIIllIIIIllIllIIIlIl()I -> net/minecraft/entity/EntityLeashKnot.getHeightPixels
+ORDER-INFERRED IIIIIIIlIlIIIIIIlllllllIl.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/EntityLeashKnot.writeEntityToNBT
+ORDER-INFERRED IIIIIIIlIlIIIIIIlllllllIl.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/EntityLeashKnot.readEntityFromNBT
+ORDER-INFERRED IllIlIllIlIllllllllIIlllI.IlIlllIIIIllIllllIllIIlIl()LIlIIlllllllIIlIIlIllIIIll; -> net/minecraft/util/ChatStyle$1.createShallowCopy
+ORDER-INFERRED IllIlIllIlIllllllllIIlllI.llIIlllIIIIlllIllIlIlllIl()LIlIIlllllllIIlIIlIllIIIll; -> net/minecraft/util/ChatStyle$1.createDeepCopy
+ORDER-INFERRED lIlIllIIIIIIllllllIllIlll.IlllIIIlIlllIllIlIIlllIlI(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockCactus.getCollisionBoundingBoxFromPool
+ORDER-INFERRED lIlIllIIIIIIllllllIllIlll.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockCactus.getSelectedBoundingBoxFromPool
+ORDER-INFERRED lIlIllIIIIIIllllllIllIlll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockCactus.renderAsNormalBlock
+ORDER-INFERRED lIlIllIIIIIIllllllIllIlll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockCactus.isOpaqueCube
+ORDER-INFERRED IIIIIllllIlllllIllIIlllll.lIIIIIIIIIlIllIIllIlIIlIl()Z -> net/minecraft/block/material/MaterialPortal.isSolid
+ORDER-INFERRED IIIIIllllIlllllIllIIlllll.IlllIIIlIlllIllIlIIlllIlI()Z -> net/minecraft/block/material/MaterialPortal.blocksLight
+ORDER-INFERRED IIIIIllllIlllllIllIIlllll.IIIIllIlIIIllIlllIlllllIl()Z -> net/minecraft/block/material/MaterialPortal.blocksMovement
+ORDER-INFERRED lIlIlIIIlllIIIlIIllIIIIlI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockVine.isOpaqueCube
+ORDER-INFERRED lIlIlIIIlllIIIlIIllIIIIlI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockVine.renderAsNormalBlock
+ORDER-INFERRED lIlIlIIllIIIlIlllllIlIIlI.lIIIIlIIllIIlIIlIIIlIIllI(I)V -> net/minecraft/scoreboard/Score.increseScore
+ORDER-INFERRED lIlIlIIllIIIlIlllllIlIIlI.lIIIIIIIIIlIllIIllIlIIlIl(I)V -> net/minecraft/scoreboard/Score.decreaseScore
+ORDER-INFERRED IlIllllIIIllIlIIlIlIIIlII.llllIlIlIlllllIllIIllIIIl()Ljava/lang/String; -> net/minecraft/entity/passive/EntitySquid.getLivingSound
+ORDER-INFERRED IlIllllIIIllIlIIlIlIIIlII.llIlIlIIIIIIIlllIIIllIlll()Ljava/lang/String; -> net/minecraft/entity/passive/EntitySquid.getHurtSound
+ORDER-INFERRED IlIllllIIIllIlIIlIlIIIlII.IllIIIIIIlIlIlllllllIIllI()Ljava/lang/String; -> net/minecraft/entity/passive/EntitySquid.getDeathSound
+ORDER-INFERRED IlIlIlllIllIIlllIlIlllIIl.lIIIIlIIllIIlIIlIIIlIIllI(LllIIIIIIlIlllllIIllllIlII;)V -> net/minecraft/entity/EntityTrackerEntry.removeFromTrackedPlayers
+ORDER-INFERRED IlIlIlllIllIIlllIlIlllIIl.IlllIIIlIlllIllIlIIlllIlI(LllIIIIIIlIlllllIIllllIlII;)V -> net/minecraft/entity/EntityTrackerEntry.removeTrackedPlayerSymmetric
+ORDER-INFERRED IIlllIllIlIllIIlIIIlIIlll.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/client/particle/EntityFX.writeEntityToNBT
+ORDER-INFERRED IIlllIllIlIllIIlIIIlIIlll.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/client/particle/EntityFX.readEntityFromNBT
+ORDER-INFERRED IllIIlIlllIIlIIlIlIIlllll.lIIIIlIIllIIlIIlIIIlIIllI()Ljava/lang/String; -> net/minecraft/world/storage/WorldInfo$5.call
+ORDER-INFERRED IllIlIIIIIIllIIIIIllIllIl.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/entity/player/InventoryPlayer.openChest
+ORDER-INFERRED IllIlIIIIIIllIIIIIllIllIl.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/entity/player/InventoryPlayer.closeChest
+ORDER-INFERRED lIIIlIlIIllIIIIlIIIllllll.IIIIllIIllIIIIllIllIIIlIl(I)I -> net/minecraft/block/BlockRotatedPillar.damageDropped
+ORDER-INFERRED lIIIlIlIIllIIIIlIIIllllll.IlIlllIIIIllIllllIllIIlIl(I)I -> net/minecraft/block/BlockRotatedPillar.func_150162_k
+ORDER-INFERRED llIllIIlIllllllIlllIlIlIl.IIIIllIlIIIllIlllIlllllIl()I -> net/minecraft/realms/RealmsScrolledSelectionList.getItemCount
+ORDER-INFERRED llIllIIlIllllllIlllIlIlIl.IlIlIIIlllIIIlIlllIlIllIl()I -> net/minecraft/realms/RealmsScrolledSelectionList.getMaxPosition
+ORDER-INFERRED IlIIlIIIIllIIIlIIIllIllll.lIIIIlIIllIIlIIlIIIlIIllI()Ljava/lang/String; -> net/minecraft/world/World$3.call
+ORDER-INFERRED lllIlIIIIIllllIIIlIIlIIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockLiquid.renderAsNormalBlock
+ORDER-INFERRED lllIlIIIIIllllIIIlIIlIIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockLiquid.isOpaqueCube
+ORDER-INFERRED llllIllIlIIlIllIllIIIIIII.lIIIIlIIllIIlIIlIIIlIIllI()F -> net/minecraft/dispenser/BehaviorProjectileDispense.func_82498_a
+ORDER-INFERRED llllIllIlIIlIllIllIIIIIII.lIIIIIIIIIlIllIIllIlIIlIl()F -> net/minecraft/dispenser/BehaviorProjectileDispense.func_82500_b
+ORDER-INFERRED IlIllIIllIllIlIlIlIlIIIII.lIIIIlIIllIIlIIlIIIlIIllI()F -> net/minecraft/init/Bootstrap$5$1.func_82498_a
+ORDER-INFERRED IlIllIIllIllIlIlIlIlIIIII.lIIIIIIIIIlIllIIllIlIIlIl()F -> net/minecraft/init/Bootstrap$5$1.func_82500_b
+ORDER-INFERRED IllllllIlIllllIIIIIlIIIII.IllIIIIIIIlIlIllllIIllIII()Z -> net/minecraft/item/ItemCarrotOnAStick.isFull3D
+ORDER-INFERRED IllllllIlIllllIIIIIlIIIII.lIIIIllIIlIlIllIIIlIllIlI()Z -> net/minecraft/item/ItemCarrotOnAStick.shouldRotateAroundWhenRendering
+ORDER-INFERRED IlIIIlIIlIIllIllllIlIlIll.lIIIIlIIllIIlIIlIIIlIIllI(IIII)V -> net/minecraft/client/gui/Gui.drawHorizontalLine
+ORDER-INFERRED IlIIIlIIlIIllIllllIlIlIll.lIIIIIIIIIlIllIIllIlIIlIl(IIII)V -> net/minecraft/client/gui/Gui.drawVerticalLine
+ORDER-INFERRED llIlIIIllIIIIlIlIlIIllIlI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockTripWire.isOpaqueCube
+ORDER-INFERRED llIlIIIllIIIIlIlIlIIllIlI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockTripWire.renderAsNormalBlock
+ORDER-INFERRED lIllIlIlllIIIIIlIIllllIll.IIIIllIIllIIIIllIllIIIlIl()I -> net/minecraft/tileentity/TileEntityBeacon.getSizeInventory
+ORDER-INFERRED lIllIlIlllIIIIIlIIllllIll.IllIlIIIIlllIIllIIlllIIlI()I -> net/minecraft/tileentity/TileEntityBeacon.getInventoryStackLimit
+ORDER-INFERRED lIllIlIlllIIIIIlIIllllIll.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/tileentity/TileEntityBeacon.openChest
+ORDER-INFERRED lIllIlIlllIIIIIlIIllllIll.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/tileentity/TileEntityBeacon.closeChest
+ORDER-INFERRED IlIIIIIllIllIlIIllllIIlII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockPane.isOpaqueCube
+ORDER-INFERRED IlIIIIIllIllIlIIllllIIlII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockPane.renderAsNormalBlock
+ORDER-INFERRED lIlllllllllIlIIIlIIIIlIIl.IIIllIllIlIlllllllIlIlIII()Z -> net/minecraft/scoreboard/Team.func_98297_h
+ORDER-INFERRED lIlllllllllIlIIIlIIIIlIIl.IlIlIIIlllIIIlIlllIlIllIl()Z -> net/minecraft/scoreboard/Team.getAllowFriendlyFire
+ORDER-INFERRED IlllIllIIIIlllIllIIIIIlII.lIIIIlIIllIIlIIlIIIlIIllI()I -> net/minecraft/util/IIcon.getIconWidth
+ORDER-INFERRED IlllIllIIIIlllIllIIIIIlII.lIIIIIIIIIlIllIIllIlIIlIl()I -> net/minecraft/util/IIcon.getIconHeight
+ORDER-INFERRED IlllIllIIIIlllIllIIIIIlII.lIIIIlIIllIIlIIlIIIlIIllI(D)F -> net/minecraft/util/IIcon.getInterpolatedU
+ORDER-INFERRED IlllIllIIIIlllIllIIIIIlII.lIIIIIIIIIlIllIIllIlIIlIl(D)F -> net/minecraft/util/IIcon.getInterpolatedV
+ORDER-INFERRED IIIllIlllIlIIIlIlIIlllIIl.IIIIllIIllIIIIllIllIIIlIl()V -> net/minecraft/entity/ai/EntityAIBase.startExecuting
+ORDER-INFERRED IIIllIlllIlIIIlIlIIlllIIl.IlllIIIlIlllIllIlIIlllIlI()V -> net/minecraft/entity/ai/EntityAIBase.resetTask
+ORDER-INFERRED IIIllIlllIlIIIlIlIIlllIIl.IIIIllIlIIIllIlllIlllllIl()V -> net/minecraft/entity/ai/EntityAIBase.updateTask
+ORDER-INFERRED IIlIlllIlIlIIlIlIIlIIllIl.lIllIllIlIIllIllIlIlIIlIl()V -> net/minecraft/inventory/InventoryCrafting.markDirty
+ORDER-INFERRED IIlIlllIlIlIIlIlIIlIIllIl.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/inventory/InventoryCrafting.openChest
+ORDER-INFERRED IIlIlllIlIlIIlIlIIlIIllIl.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/inventory/InventoryCrafting.closeChest
+ORDER-INFERRED lIIIIllIIIIIllIlllllIIIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockStairs.isOpaqueCube
+ORDER-INFERRED lIIIIllIIIIIllIlllllIIIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockStairs.renderAsNormalBlock
+ORDER-INFERRED lIIIIllIIIIIllIlllllIIIIl.IlIlIIIlllIIIlIlllIlIllIl(LlIIllIIIllIIIIllIllIIllIl;III)Z -> net/minecraft/block/BlockStairs.func_150145_f
+ORDER-INFERRED lIIIIllIIIIIllIlllllIIIIl.IIIllIllIlIlllllllIlIlIII(LlIIllIIIllIIIIllIllIIllIl;III)Z -> net/minecraft/block/BlockStairs.func_150144_g
+ORDER-INFERRED lIIIIllIIIIIllIlllllIIIIl.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;IIILjava/util/Random;)V -> net/minecraft/block/BlockStairs.randomDisplayTick
+ORDER-INFERRED lIIIIllIIIIIllIlllllIIIIl.lIIIIlIIllIIlIIlIIIlIIllI(LIIIIIIllIlIIIIlIlllIllllI;IIILjava/util/Random;)V -> net/minecraft/block/BlockStairs.updateTick
+ORDER-INFERRED llIIlIlIIllllIIIIIIIIIIlI.lIIIIIIIIIlIllIIllIlIIlIl()Z -> net/minecraft/block/material/Material.isSolid
+ORDER-INFERRED llIIlIlIIllllIIIIIIIIIIlI.IlllIIIlIlllIllIlIIlllIlI()Z -> net/minecraft/block/material/Material.blocksLight
+ORDER-INFERRED llIIlIlIIllllIIIIIIIIIIlI.IIIIllIlIIIllIlllIlllllIl()Z -> net/minecraft/block/material/Material.blocksMovement
+ORDER-INFERRED IIlIllIllllIIlllllIlllllI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockTrapDoor.isOpaqueCube
+ORDER-INFERRED IIlIllIllllIIlllllIlllllI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockTrapDoor.renderAsNormalBlock
+ORDER-INFERRED IIlIllIllllIIlllllIlllllI.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockTrapDoor.getSelectedBoundingBoxFromPool
+ORDER-INFERRED IIlIllIllllIIlllllIlllllI.IlllIIIlIlllIllIlIIlllIlI(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockTrapDoor.getCollisionBoundingBoxFromPool
+ORDER-INFERRED IIllIIlIllIllIllIIIIIlIII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockBush.isOpaqueCube
+ORDER-INFERRED IIllIIlIllIllIllIIIIIlIII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockBush.renderAsNormalBlock
+ORDER-INFERRED lIIlllIllllIIlIlIllllIIII.IlllIIllllllllIlIlIlllllI()F -> net/minecraft/entity/boss/IBossDisplayData.getMaxHealth
+ORDER-INFERRED lIIlllIllllIIlIlIllllIIII.lIIIlIlIIIlIlIlllIlIlllII()F -> net/minecraft/entity/boss/IBossDisplayData.getHealth
+ORDER-INFERRED IllIlIIIlIIlllIIIlIIlIllI.IIIIllIlIIIllIlllIlllllIl(II)LlIlllllIIllIlIlIlllIIIIII; -> net/minecraft/world/chunk/IChunkProvider.provideChunk
+ORDER-INFERRED IllIlIIIlIIlllIIIlIIlIllI.IlllIIIlIlllIllIlIIlllIlI(II)LlIlllllIIllIlIlIlllIIIIII; -> net/minecraft/world/chunk/IChunkProvider.loadChunk
+ORDER-INFERRED IllIlIIIlIIlllIIIlIIlIllI.lIIIIIIIIIlIllIIllIlIIlIl()Z -> net/minecraft/world/chunk/IChunkProvider.unloadQueuedChunks
+ORDER-INFERRED IllIlIIIlIIlllIIIlIIlIllI.IlllIIIlIlllIllIlIIlllIlI()Z -> net/minecraft/world/chunk/IChunkProvider.canSave
+ORDER-INFERRED IIllIllIlllllIIlIIlIIlIIl.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/item/EntityEnderCrystal.writeEntityToNBT
+ORDER-INFERRED IIllIllIlllllIIlIIlIIlIIl.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/item/EntityEnderCrystal.readEntityFromNBT
+ORDER-INFERRED IIllllIlIIIIIlIIIlIIIIlIl.lIIIIlIIllIIlIIlIIIlIIllI()I -> net/minecraft/client/gui/GuiSlotRealmsProxy.getSize
+ORDER-INFERRED IIllllIlIIIIIlIIIlIIIIlIl.lIIIIIIIIIlIllIIllIlIIlIl()I -> net/minecraft/client/gui/GuiSlotRealmsProxy.getContentHeight
+ORDER-INFERRED IIlIllIIIlIIIIlIIIIllIllI.lIIIIIIIIIlIllIIllIlIIlIl(II)I -> net/minecraft/potion/PotionHelper.isFlagSet
+ORDER-INFERRED IIlIllIIIlIIIIlIIIIllIllI.IlllIIIlIlllIllIlIIlllIlI(II)I -> net/minecraft/potion/PotionHelper.isFlagUnset
+ORDER-INFERRED lIlIIllIIIIIIIIllIIIIlIII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockSlab.isOpaqueCube
+ORDER-INFERRED lIlIIllIIIIIIIIllIIIIlIII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockSlab.renderAsNormalBlock
+ORDER-INFERRED lllIIlIlIIlIlIIIllIllIlIl.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/inventory/InventoryBasic.openChest
+ORDER-INFERRED lllIIlIlIIlIlIIIllIllIlIl.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/inventory/InventoryBasic.closeChest
+ORDER-INFERRED lIlllIIIllIIllIIIIlllllIl.lIIIIlIIllIIlIIlIIIlIIllI()Ljava/lang/String; -> net/minecraft/world/storage/WorldInfo$4.call
+ORDER-INFERRED IllIIlIlIlIlllIIIIIlIIIll.lIIIIIIIIIlIllIIllIlIIlIl()I -> net/minecraft/tileentity/MobSpawnerBaseLogic.getSpawnerX
+ORDER-INFERRED IllIIlIlIlIlllIIIIIlIIIll.IlllIIIlIlllIllIlIIlllIlI()I -> net/minecraft/tileentity/MobSpawnerBaseLogic.getSpawnerY
+ORDER-INFERRED IllIIlIlIlIlllIIIIIlIIIll.IIIIllIlIIIllIlllIlllllIl()I -> net/minecraft/tileentity/MobSpawnerBaseLogic.getSpawnerZ
+ORDER-INFERRED lllIIIlllllIIlIIlIllllIII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockCocoa.renderAsNormalBlock
+ORDER-INFERRED lllIIIlllllIIlIIlIllllIII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockCocoa.isOpaqueCube
+ORDER-INFERRED lllIIIlllllIIlIIlIllllIII.IlllIIIlIlllIllIlIIlllIlI(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockCocoa.getCollisionBoundingBoxFromPool
+ORDER-INFERRED lllIIIlllllIIlIIlIllllIII.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockCocoa.getSelectedBoundingBoxFromPool
+ORDER-INFERRED lIIIlllllIIlIlIlIIIlIIllI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockWall.renderAsNormalBlock
+ORDER-INFERRED lIIIlllllIIlIlIlIIIlIIllI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockWall.isOpaqueCube
+ORDER-INFERRED lIllIIIIIIlIlllllIllIIlIl.llllIlIlIlllllIllIIllIIIl()Ljava/lang/String; -> net/minecraft/entity/passive/EntitySheep.getLivingSound
+ORDER-INFERRED lIllIIIIIIlIlllllIllIIlIl.llIlIlIIIIIIIlllIIIllIlll()Ljava/lang/String; -> net/minecraft/entity/passive/EntitySheep.getHurtSound
+ORDER-INFERRED lIllIIIIIIlIlllllIllIIlIl.IllIIIIIIlIlIlllllllIIllI()Ljava/lang/String; -> net/minecraft/entity/passive/EntitySheep.getDeathSound
+ORDER-INFERRED IllIllllIllIllIllIlllIlII.lIIIIlIIllIIlIIlIIIlIIllI(II)V -> net/minecraft/client/gui/GuiSlot.func_148132_a
+ORDER-INFERRED IllIllllIllIllIllIlllIlII.lIIIIIIIIIlIllIIllIlIIlIl(II)V -> net/minecraft/client/gui/GuiSlot.func_148142_b
+ORDER-INFERRED llIIIIIIlIlllllIIllllIlII.lIIIIIIIIIlIllIIllIlIIlIl(LIllIllIIlIIlIlllIIllIIIlI;)V -> net/minecraft/entity/player/EntityPlayerMP.addChatComponentMessage
+ORDER-INFERRED llIIIIIIlIlllllIIllllIlII.lIIIIlIIllIIlIIlIIIlIIllI(LIllIllIIlIIlIlllIIllIIIlI;)V -> net/minecraft/entity/player/EntityPlayerMP.addChatMessage
+ORDER-INFERRED lIllIIIIlIIIlllIllIIllIlI.llIlIlIIIIIIIlllIIIllIlll()Ljava/lang/String; -> net/minecraft/entity/passive/EntityCow.getHurtSound
+ORDER-INFERRED lIllIIIIlIIIlllIllIIllIlI.IllIIIIIIlIlIlllllllIIllI()Ljava/lang/String; -> net/minecraft/entity/passive/EntityCow.getDeathSound
+ORDER-INFERRED IlIIIIllIlIIIlIIIIIlIlIlI.lIIIIIIIIIlIllIIllIlIIlIl(Ljava/lang/String;)V -> net/minecraft/server/MinecraftServer$1.displaySavingString
+ORDER-INFERRED IlIIIIllIlIIIlIIIIIlIlIlI.lIIIIlIIllIIlIIlIIIlIIllI(Ljava/lang/String;)V -> net/minecraft/server/MinecraftServer$1.resetProgressAndMessage
+ORDER-INFERRED IlIIIIllIlIIIlIIIIIlIlIlI.IIIIllIlIIIllIlllIlllllIl(Ljava/lang/String;)V -> net/minecraft/server/MinecraftServer$1.displayLoadingString
+ORDER-INFERRED IllIlIllIIllllIllIIIIllll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockSnow.isOpaqueCube
+ORDER-INFERRED IllIlIllIIllllIllIIIIllll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockSnow.renderAsNormalBlock
+ORDER-INFERRED lIIIlllllIlIlIlIIIllIllll.lIIIIIIIIIlIllIIllIlIIlIl()Z -> net/minecraft/block/material/MaterialLogic.isSolid
+ORDER-INFERRED lIIIlllllIlIlIlIIIllIllll.IlllIIIlIlllIllIlIIlllIlI()Z -> net/minecraft/block/material/MaterialLogic.blocksLight
+ORDER-INFERRED lIIIlllllIlIlIlIIIllIllll.IIIIllIlIIIllIlllIlllllIl()Z -> net/minecraft/block/material/MaterialLogic.blocksMovement
+ORDER-INFERRED lIIIllIllIllIlllIlIIlIlII.lIIIIlIIllIIlIIlIIIlIIllI(Ljava/lang/String;)V -> net/minecraft/client/Minecraft.checkGLError
+ORDER-INFERRED lIIIllIllIllIlllIlIIlIlII.lIIlllIIlIlllllllllIIIIIl()Z -> net/minecraft/client/Minecraft.isDemo
+ORDER-INFERRED lIIIllIllIllIlllIlIIlIlII.lIlIlIllIIIIIIIIllllIIllI()Z -> net/minecraft/client/Minecraft.isSnooperEnabled
+ORDER-INFERRED lIIIllIllIllIlllIlIIlIlII.llllIIIIlIlIllIIIllllIIll()Z -> net/minecraft/client/Minecraft.isIntegratedServerRunning
+ORDER-INFERRED IIIIlllIIIlIlIlIIIIIlllIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockSign.renderAsNormalBlock
+ORDER-INFERRED IIIIlllIIIlIlIlIIIIIlllIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockSign.isOpaqueCube
+ORDER-INFERRED lIIIIlIIIlIIIlllIIIIIlIlI.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIlIllIIllIIIIllIIlIlII;)V -> net/minecraft/profiler/IPlayerUsage.addServerStatsToSnooper
+ORDER-INFERRED lIIIIlIIIlIIIlllIIIIIlIlI.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIlIllIIllIIIIllIIlIlII;)V -> net/minecraft/profiler/IPlayerUsage.addServerTypeToSnooper
+ORDER-INFERRED IIllIlIlllIlIlIIIllIllIll.lIIIIIIIIIlIllIIllIlIIlIl(II)V -> net/minecraft/realms/RealmsButton.clicked
+ORDER-INFERRED IIllIlIlllIlIlIIIllIllIll.IlllIIIlIlllIllIlIIlllIlI(II)V -> net/minecraft/realms/RealmsButton.released
+ORDER-INFERRED IIllIlIlllIlIlIIIllIllIll.IIIIllIlIIIllIlllIlllllIl(II)V -> net/minecraft/realms/RealmsButton.renderBg
+ORDER-INFERRED IIIlIIlIIIIIllIlIlllIlllI.lIIIIlIIllIIlIIlIIIlIIllI()F -> net/minecraft/init/Bootstrap$4.func_82498_a
+ORDER-INFERRED IIIlIIlIIIIIllIlIlllIlllI.lIIIIIIIIIlIllIIllIlIIlIl()F -> net/minecraft/init/Bootstrap$4.func_82500_b
+ORDER-INFERRED IllllIlIIIIlllllIIIIllllI.lIIIIlIIllIIlIIlIIIlIIllI(Ljava/lang/String;)Z -> net/minecraft/world/storage/SaveFormatOld.func_154334_a
+ORDER-INFERRED IllllIlIIIIlllllIIIIllllI.lIIIIIIIIIlIllIIllIlIIlIl(Ljava/lang/String;)Z -> net/minecraft/world/storage/SaveFormatOld.isOldMapFormat
+ORDER-INFERRED IIIllllIllIlIllIlIIIIIIlI.IIIllIllIlIlllllllIlIlIII()Z -> net/minecraft/entity/item/EntityFallingBlock.canTriggerWalking
+ORDER-INFERRED IIIllllIllIlIllIlIIIIIIlI.lIlIlIlIIlIlllIIIIIIllllI()Z -> net/minecraft/entity/item/EntityFallingBlock.canRenderOnFire
+ORDER-INFERRED lIIllllllllIIllIIlIlllIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockDaylightDetector.renderAsNormalBlock
+ORDER-INFERRED lIIllllllllIIllIIlIlllIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockDaylightDetector.isOpaqueCube
+ORDER-INFERRED llllllIIIlIIIllIlIIIIlIll.IlllIIIlIlllIllIlIIlllIlI()V -> net/minecraft/client/gui/GuiScreenResourcePacks.initGui
+ORDER-INFERRED lIllllIIlIIIlIIIIlllllIll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockEnchantmentTable.renderAsNormalBlock
+ORDER-INFERRED lIllllIIlIIIlIIIIlllllIll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockEnchantmentTable.isOpaqueCube
+ORDER-INFERRED lIIIllIIIIIlIIIIIIIlIlIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockPistonMoving.isOpaqueCube
+ORDER-INFERRED lIIIllIIIIIlIIIIIIIlIlIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockPistonMoving.renderAsNormalBlock
+ORDER-INFERRED llllIlIlIIIllIlIllllllIlI.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureNetherBridgePieces$Start.readStructureFromNBT
+ORDER-INFERRED llllIlIlIIIllIlIllllllIlI.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureNetherBridgePieces$Start.writeStructureToNBT
+ORDER-INFERRED IIlIlllIlllIllIIIIIlIlIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockFence.isOpaqueCube
+ORDER-INFERRED IIlIlllIlllIllIIIIIlIlIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockFence.renderAsNormalBlock
+ORDER-INFERRED IIllIIIIllllIIIIlllIlIlII.lIIIIIIIIIlIllIIllIlIIlIl()V -> net/minecraft/client/renderer/ItemRenderer.resetEquippedProgress
+ORDER-INFERRED IIllIIIIllllIIIIlllIlIlII.IlllIIIlIlllIllIlIIlllIlI()V -> net/minecraft/client/renderer/ItemRenderer.resetEquippedProgress2
+ORDER-INFERRED IIIIIIlIIlIlllIlIlIIIIlll.lIIIIlIIllIIlIIlIIIlIIllI(F)F -> net/minecraft/realms/RealmsMth.sin
+ORDER-INFERRED IIIIIIlIIlIlllIlIlIIIIlll.IIIIllIIllIIIIllIllIIIlIl(F)F -> net/minecraft/realms/RealmsMth.cos
+ORDER-INFERRED lIlIlllIllIlllIIllIllIllI.lIIIIlIIllIIlIIlIIIlIIllI(ILlIlIlIlIlIllllIlllIIIlIlI;I)Z -> net/minecraft/inventory/ISidedInventory.canInsertItem
+ORDER-INFERRED lIlIlllIllIlllIIllIllIllI.lIIIIIIIIIlIllIIllIlIIlIl(ILlIlIlIlIlIllllIlllIIIlIlI;I)Z -> net/minecraft/inventory/ISidedInventory.canExtractItem
+ORDER-INFERRED IIIlIlllIlIllIIlIIIIIIllI.lIIIIIIIIIlIllIIllIlIIlIl(ZI)V -> net/minecraft/entity/EntityLivingBase.dropEquipment
+ORDER-INFERRED IIIlIlllIlIllIIlIIIIIIllI.lIIIIlIIllIIlIIlIIIlIIllI(ZI)V -> net/minecraft/entity/EntityLivingBase.dropFewItems
+ORDER-INFERRED lIlIIIlllIIIIIlIIIlIIIlll.llllIlIlIlllllIllIIllIIIl()Ljava/lang/String; -> net/minecraft/entity/passive/EntityPig.getLivingSound
+ORDER-INFERRED lIlIIIlllIIIIIlIIIlIIIlll.llIlIlIIIIIIIlllIIIllIlll()Ljava/lang/String; -> net/minecraft/entity/passive/EntityPig.getHurtSound
+ORDER-INFERRED IlllIIIIIllllIllIllIIllll.lIIIIlIIllIIlIIlIIIlIIllI()Ljava/lang/String; -> net/minecraft/client/resources/ResourcePackListEntry.func_148311_a
+ORDER-INFERRED IlllIIIIIllllIllIllIIllll.lIIIIIIIIIlIllIIllIlIIlIl()Ljava/lang/String; -> net/minecraft/client/resources/ResourcePackListEntry.func_148312_b
+ORDER-INFERRED IIIIlllIIlllllIlIlllllIIl.lIIIIlIIllIIlIIlIIIlIIllI(LlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/world/chunk/EmptyChunk.addEntity
+ORDER-INFERRED IIIIlllIIlllllIlIlllllIIl.lIIIIIIIIIlIllIIllIlIIlIl(LlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/world/chunk/EmptyChunk.removeEntity
+ORDER-INFERRED IIllIlIlIIllIIllIlIIIllII.lIIIIlIIllIIlIIlIIIlIIllI(LIIlllIIllIllIlIllIIIIIIlI;IILlIllIIIIlllllIIlIllIIIIII;)LlIllIIIIlllllIIlIllIIIIII; -> net/minecraft/entity/ai/RandomPositionGenerator.findRandomTargetBlockTowards
+ORDER-INFERRED IIllIlIlIIllIIllIlIIIllII.lIIIIIIIIIlIllIIllIlIIlIl(LIIlllIIllIllIlIllIIIIIIlI;IILlIllIIIIlllllIIlIllIIIIII;)LlIllIIIIlllllIIlIllIIIIII; -> net/minecraft/entity/ai/RandomPositionGenerator.findRandomTargetBlockAwayFrom
+ORDER-INFERRED lllllIIIlllIIlllIlIIIIllI.llIlIIIllIIIIlllIlIIIIIlI()Z -> net/minecraft/block/BlockRailDetector.canProvidePower
+ORDER-INFERRED lllllIIIlllIIlllIlIIIIllI.lllIlIIllllIIIIlIllIlIIII()Z -> net/minecraft/block/BlockRailDetector.hasComparatorInputOverride
+ORDER-INFERRED IllllIIllIIIIIlIIIllIllII.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureMineshaftPieces$Stairs.writeStructureToNBT
+ORDER-INFERRED IllllIIllIIIIIlIIIllIllII.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureMineshaftPieces$Stairs.readStructureFromNBT
+ORDER-INFERRED lIlIlllIllIlIllIIIlllIlII.lIIIIlIIllIIlIIlIIIlIIllI(F)F -> net/minecraft/util/MathHelper.sin
+ORDER-INFERRED lIlIlllIllIlIllIIIlllIlII.lIIIIIIIIIlIllIIllIlIIlIl(F)F -> net/minecraft/util/MathHelper.cos
+ORDER-INFERRED lllIIlIlIIlllIIlllIllIIII.lIIIIIllllIIIIlIlIIIIlIlI()Ljava/lang/String; -> net/minecraft/entity/monster/EntitySlime.getJumpSound
+ORDER-INFERRED lllIIlIlIIlllIIlllIllIIII.llIlIlIIIIIIIlllIIIllIlll()Ljava/lang/String; -> net/minecraft/entity/monster/EntitySlime.getHurtSound
+ORDER-INFERRED lllIIlIlIIlllIIlllIllIIII.IllIIIIIIlIlIlllllllIIllI()Ljava/lang/String; -> net/minecraft/entity/monster/EntitySlime.getDeathSound
+ORDER-INFERRED IIIlllllIIllIIIIlIllIIIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockFarmland.isOpaqueCube
+ORDER-INFERRED IIIlllllIIllIIIIlIllIIIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockFarmland.renderAsNormalBlock
+ORDER-INFERRED lIlIllIlllIIlIllIIllIlllI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockRedstoneDiode.renderAsNormalBlock
+ORDER-INFERRED lIlIllIlllIIlIllIIllIlllI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockRedstoneDiode.isOpaqueCube
+ORDER-INFERRED lIlIllIlllIIlIllIIllIlllI.IIIIlIIIlllllllllIlllIlll()LlIlIllIlllIIlIllIIllIlllI; -> net/minecraft/block/BlockRedstoneDiode.getBlockPowered
+ORDER-INFERRED lIlIllIlllIIlIllIIllIlllI.IlIllllIIIlIllllIIIIIllII()LlIlIllIlllIIlIllIIllIlllI; -> net/minecraft/block/BlockRedstoneDiode.getBlockUnpowered
+ORDER-INFERRED llIlIIlIIIIIllIllIlllIIII.IIIIllIlIIIllIlllIlllllIl()Z -> net/minecraft/world/WorldProviderHell.isSurfaceWorld
+ORDER-INFERRED llIlIIlIIIIIllIllIlllIIII.IIIIllIIllIIIIllIllIIIlIl()Z -> net/minecraft/world/WorldProviderHell.canRespawnHere
+ORDER-INFERRED IlIIllIlIllllIIIIIIIllIII.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/inventory/InventoryMerchant.openChest
+ORDER-INFERRED IlIIllIlIllllIIIIIIIllIII.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/inventory/InventoryMerchant.closeChest
+ORDER-INFERRED llIIlIIIlllIlllllIlllllll.lIIlIlIllIIlIIIlIIIlllIII(I)LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/inventory/InventoryLargeChest.getStackInSlot
+ORDER-INFERRED llIIlIIIlllIlllllIlllllll.IIIlllIIIllIllIlIIIIIIlII(I)LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/inventory/InventoryLargeChest.getStackInSlotOnClosing
+ORDER-INFERRED llIIlIIIlllIlllllIlllllll.lIllIllIlIIllIllIlIlIIlIl()V -> net/minecraft/inventory/InventoryLargeChest.markDirty
+ORDER-INFERRED llIIlIIIlllIlllllIlllllll.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/inventory/InventoryLargeChest.openChest
+ORDER-INFERRED llIIlIIIlllIlllllIlllllll.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/inventory/InventoryLargeChest.closeChest
+ORDER-INFERRED IlIIIIIIIIlIlIlIIIIllIlIl.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/item/EntityEnderEye.writeEntityToNBT
+ORDER-INFERRED IlIIIIIIIIlIlIlIIIIllIlIl.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/item/EntityEnderEye.readEntityFromNBT
+ORDER-INFERRED llIllllIlllllllllIIlllIll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockFlowerPot.isOpaqueCube
+ORDER-INFERRED llIllllIlllllllllIIlllIll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockFlowerPot.renderAsNormalBlock
+ORDER-INFERRED IIIllIlllllllllIllIIlIIll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockAnvil.renderAsNormalBlock
+ORDER-INFERRED IIIllIlllllllllIllIIlIIll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockAnvil.isOpaqueCube
+ORDER-INFERRED lIlIlIlIIlllIIIIIIIlllIlI.lIIIIIIIIIlIllIIllIlIIlIl:D -> net/minecraft/client/renderer/entity/RenderManager.renderPosX
+ORDER-INFERRED lIlIlIlIIlllIIIIIIIlllIlI.IlllIIIlIlllIllIlIIlllIlI:D -> net/minecraft/client/renderer/entity/RenderManager.renderPosY
+ORDER-INFERRED lIlIlIlIIlllIIIIIIIlllIlI.IIIIllIlIIIllIlllIlllllIl:D -> net/minecraft/client/renderer/entity/RenderManager.renderPosZ
+ORDER-INFERRED lllIIlIlllIIlIIIIllIIlIlI.IlIIIlIIllIIIIllllIlIlIlI:Z -> net/minecraft/client/entity/EntityClientPlayerMP.wasSprinting
+ORDER-INFERRED lllIlIIIIlIIlIlIIlIlIlIll.IIllllllIlIIIIlllIlIlIlll:Z -> net/minecraft/client/settings/GameSettings$Options.enumFloat
+ORDER-INFERRED lllIlIIIIlIIlIlIIlIlIlIll.IlllIIllIlllllIIIlIllIIII:Z -> net/minecraft/client/settings/GameSettings$Options.enumBoolean
+ORDER-INFERRED lllIlIIIIlIIlIlIIlIlIlIll.lIIIIlIIllIIlIIlIIIlIIllI()Z -> net/minecraft/client/settings/GameSettings$Options.getEnumFloat
+ORDER-INFERRED lllIlIIIIlIIlIlIIlIlIlIll.lIIIIIIIIIlIllIIllIlIIlIl()Z -> net/minecraft/client/settings/GameSettings$Options.getEnumBoolean
+ORDER-INFERRED lllIllIIllIllIlIIIIIIIlll.IllIIIIIIIlIlIllllIIllIII()Z -> net/minecraft/item/ItemFishingRod.isFull3D
+ORDER-INFERRED lllIllIIllIllIlIIIIIIIlll.lIIIIllIIlIlIllIIIlIllIlI()Z -> net/minecraft/item/ItemFishingRod.shouldRotateAroundWhenRendering
+ORDER-INFERRED lIlIIIIllllllIllllllIlIII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockBrewingStand.isOpaqueCube
+ORDER-INFERRED lIlIIIIllllllIllllllIlIII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockBrewingStand.renderAsNormalBlock
+ORDER-INFERRED IllIllIIlIIlIlllIIllIIIlI.IlIlIIIlllIIIlIlllIlIllIl()Ljava/lang/String; -> net/minecraft/util/IChatComponent.getUnformattedTextForChat
+ORDER-INFERRED IllIllIIlIIlIlllIIllIIIlI.IlllIIIlIlllIllIlIIlllIlI()Ljava/lang/String; -> net/minecraft/util/IChatComponent.getUnformattedText
+ORDER-INFERRED IllIllIIlIIlIlllIIllIIIlI.IIIIllIlIIIllIlllIlllllIl()Ljava/lang/String; -> net/minecraft/util/IChatComponent.getFormattedText
+ORDER-INFERRED IlIllIlIlIlIIllIIIlIlIllI.IlIlIIIlllIlIllIlIIIlllIl()Z -> net/minecraft/entity/passive/EntityVillager.canDespawn
+ORDER-INFERRED IlIllIlIlIlIIllIIIlIlIllI.lIlllllIlIllllIIIllllllII()Z -> net/minecraft/entity/passive/EntityVillager.allowLeashing
+ORDER-INFERRED IlIllIIlIlIllIlIllllllllI.lIIIIIIIIIlIllIIllIlIIlIl(DDD)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/util/AxisAlignedBB.expand
+ORDER-INFERRED IlIllIIlIlIllIlIllllllllI.IIIIllIIllIIIIllIllIIIlIl(DDD)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/util/AxisAlignedBB.contract
+ORDER-INFERRED IlIllIIlIlIllIlIllllllllI.lIIIIlIIllIIlIIlIIIlIIllI(LIlIllIIlIlIllIlIllllllllI;D)D -> net/minecraft/util/AxisAlignedBB.calculateXOffset
+ORDER-INFERRED IlIllIIlIlIllIlIllllllllI.lIIIIIIIIIlIllIIllIlIIlIl(LIlIllIIlIlIllIlIllllllllI;D)D -> net/minecraft/util/AxisAlignedBB.calculateYOffset
+ORDER-INFERRED IlIllIIlIlIllIlIllllllllI.IlllIIIlIlllIllIlIIlllIlI(LIlIllIIlIlIllIlIllllllllI;D)D -> net/minecraft/util/AxisAlignedBB.calculateZOffset
+ORDER-INFERRED llllIlllIlIIlIllllIIlllIl.lIIIIlIIllIIlIIlIIIlIIllI(III)V -> net/minecraft/world/IWorldAccess.markBlockForUpdate
+ORDER-INFERRED llllIlllIlIIlIllllIIlllIl.lIIIIIIIIIlIllIIllIlIIlIl(III)V -> net/minecraft/world/IWorldAccess.markBlockForRenderUpdate
+ORDER-INFERRED llllIlllIlIIlIllllIIlllIl.lIIIIlIIllIIlIIlIIIlIIllI(LlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/world/IWorldAccess.onEntityCreate
+ORDER-INFERRED llllIlllIlIIlIllllIIlllIl.lIIIIIIIIIlIllIIllIlIIlIl(LlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/world/IWorldAccess.onEntityDestroy
+ORDER-INFERRED llllIlllIlIIlIllllIIlllIl.lIIIIlIIllIIlIIlIIIlIIllI(IIIII)V -> net/minecraft/world/IWorldAccess.broadcastSound
+ORDER-INFERRED llllIlllIlIIlIllllIIlllIl.lIIIIIIIIIlIllIIllIlIIlIl(IIIII)V -> net/minecraft/world/IWorldAccess.destroyBlockPartially
+ORDER-INFERRED lIIllIIIllIIIIllIllIIllIl.lIIIIlIIllIIlIIlIIIlIIllI(IIII)I -> net/minecraft/world/IBlockAccess.getLightBrightnessForSkyBlocks
+ORDER-INFERRED lIIllIIIllIIIIllIllIIllIl.lIIIIIIIIIlIllIIllIlIIlIl(IIII)I -> net/minecraft/world/IBlockAccess.isBlockProvidingPowerTo
+ORDER-INFERRED lIIIIIllIlIlIIIIIIIIlllII.lIIIIlIIllIIlIIlIIIlIIllI(LlIlIllllllllIlIIIllIIllII;)V -> net/minecraft/network/status/client/C00PacketServerQuery.readPacketData
+ORDER-INFERRED lIIIIIllIlIlIIIIIIIIlllII.lIIIIIIIIIlIllIIllIlIIlIl(LlIlIllllllllIlIIIllIIllII;)V -> net/minecraft/network/status/client/C00PacketServerQuery.writePacketData
+ORDER-INFERRED IlIIlIllIIIIIIllIIIIlllIl.lIIIIlIIllIIlIIlIIIlIIllI([LIIlIIlIIllIIllIlIIIIIIIlI;IIII)[LIIlIIlIIllIIllIlIIIIIIIlI; -> net/minecraft/world/biome/WorldChunkManagerHell.getBiomesForGeneration
+ORDER-INFERRED IlIIlIllIIIIIIllIIIIlllIl.lIIIIIIIIIlIllIIllIlIIlIl([LIIlIIlIIllIIllIlIIIIIIIlI;IIII)[LIIlIIlIIllIIllIlIIIIIIIlI; -> net/minecraft/world/biome/WorldChunkManagerHell.loadBlockGeneratorData
+ORDER-INFERRED IlIIIllIIllllllIllIllllIl.IIIllIllIlIlllllllIlIlIII()Z -> net/minecraft/world/WorldProviderEnd.isSkyColored
+ORDER-INFERRED IlIIIllIIllllllIllIllllIl.IIIIllIIllIIIIllIllIIIlIl()Z -> net/minecraft/world/WorldProviderEnd.canRespawnHere
+ORDER-INFERRED IlIIIllIIllllllIllIllllIl.IIIIllIlIIIllIlllIlllllIl()Z -> net/minecraft/world/WorldProviderEnd.isSurfaceWorld
+ORDER-INFERRED IIIllIIlIlIlIIIlIlIIlIIlI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockCarpet.isOpaqueCube
+ORDER-INFERRED IIIllIIlIlIlIIIlIlIIlIIlI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockCarpet.renderAsNormalBlock
+ORDER-INFERRED IlIlllIlIllllIllIIllIIIlI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockDoor.isOpaqueCube
+ORDER-INFERRED IlIlllIlIllllIllIIllIIIlI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockDoor.renderAsNormalBlock
+ORDER-INFERRED IlIlllIlIllllIllIIllIIIlI.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockDoor.getSelectedBoundingBoxFromPool
+ORDER-INFERRED IlIlllIlIllllIllIIllIIIlI.IlllIIIlIlllIllIlIIlllIlI(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockDoor.getCollisionBoundingBoxFromPool
+ORDER-INFERRED lIlIIIIlllIlIIllIIIlllIll.lIIlIlIllIIlIIIlIIIlllIII:F -> net/minecraft/client/gui/FontRenderer.blue
+ORDER-INFERRED lIlIIIIlllIlIIllIIIlllIll.lIIIIIllllIIIIlIlIIIIlIlI:F -> net/minecraft/client/gui/FontRenderer.green
+ORDER-INFERRED lIlIIIIlllIlIIllIIIlllIll.lIIIIlIIllIIlIIlIIIlIIllI(Ljava/lang/String;III)I -> net/minecraft/client/gui/FontRenderer.drawStringWithShadow
+ORDER-INFERRED lIlIIIIlllIlIIllIIIlllIll.lIIIIIIIIIlIllIIllIlIIlIl(Ljava/lang/String;III)I -> net/minecraft/client/gui/FontRenderer.drawString
+ORDER-INFERRED IIIIlllIlIllIIlIllIIllIlI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockDragonEgg.isOpaqueCube
+ORDER-INFERRED IIIIlllIlIllIIlIllIIllIlI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockDragonEgg.renderAsNormalBlock
+ORDER-INFERRED llllIIIlIIIIIlIlIlllIIlll.IIllllIllllIIIlIIllllIlll()Z -> net/minecraft/entity/projectile/EntityWitherSkull.isBurning
+ORDER-INFERRED llllIIIlIIIIIlIlIlllIIlll.IIIIIlIllIllIlIIllIIlIllI()Z -> net/minecraft/entity/projectile/EntityWitherSkull.canBeCollidedWith
+ORDER-INFERRED lIlIIIlIlIIlIlllIlIIlIIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockCauldron.isOpaqueCube
+ORDER-INFERRED lIlIIIlIlIIlIlllIlIIlIIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockCauldron.renderAsNormalBlock
+ORDER-INFERRED IllIIIIIllIlIlIIlllIIIIII.IIIIllIlIIIllIlllIlllllIl()I -> net/minecraft/entity/item/EntityItemFrame.getWidthPixels
+ORDER-INFERRED IllIIIIIllIlIlIIlllIIIIII.IIIIllIIllIIIIllIllIIIlIl()I -> net/minecraft/entity/item/EntityItemFrame.getHeightPixels
+ORDER-INFERRED IllIlllIIIIlIlllIIlllIIlI.IIIIlIIIlllllllllIlllIlll()LlIIlllIIIlIllllllIlIlIIII; -> net/minecraft/block/BlockPotato.getSeed
+ORDER-INFERRED IllIlllIIIIlIlllIIlllIIlI.IlIllllIIIlIllllIIIIIllII()LlIIlllIIIlIllllllIlIlIIII; -> net/minecraft/block/BlockPotato.getCrop
+ORDER-INFERRED lIllIIIIlllllIIlIllIIIIII.lIIIIlIIllIIlIIlIIIlIIllI(LlIllIIIIlllllIIlIllIIIIII;D)LlIllIIIIlllllIIlIllIIIIII; -> net/minecraft/util/Vec3.getIntermediateWithXValue
+ORDER-INFERRED lIllIIIIlllllIIlIllIIIIII.lIIIIIIIIIlIllIIllIlIIlIl(LlIllIIIIlllllIIlIllIIIIII;D)LlIllIIIIlllllIIlIllIIIIII; -> net/minecraft/util/Vec3.getIntermediateWithYValue
+ORDER-INFERRED lIllIIIIlllllIIlIllIIIIII.IlllIIIlIlllIllIlIIlllIlI(LlIllIIIIlllllIIlIllIIIIII;D)LlIllIIIIlllllIIlIllIIIIII; -> net/minecraft/util/Vec3.getIntermediateWithZValue
+ORDER-INFERRED lIllIIIIlllllIIlIllIIIIII.lIIIIlIIllIIlIIlIIIlIIllI(F)V -> net/minecraft/util/Vec3.rotateAroundX
+ORDER-INFERRED lIllIIIIlllllIIlIllIIIIII.lIIIIIIIIIlIllIIllIlIIlIl(F)V -> net/minecraft/util/Vec3.rotateAroundY
+ORDER-INFERRED lIllIIIIlllllIIlIllIIIIII.IlllIIIlIlllIllIlIIlllIlI(F)V -> net/minecraft/util/Vec3.rotateAroundZ
+ORDER-INFERRED IlIIlIllllllIlIIllIlIlIlI.IIIIllIlIIIllIlllIlllllIl()Z -> net/minecraft/world/WorldProvider.isSurfaceWorld
+ORDER-INFERRED IlIIlIllllllIlIIllIlIlIlI.IIIIllIIllIIIIllIllIIIlIl()Z -> net/minecraft/world/WorldProvider.canRespawnHere
+ORDER-INFERRED IlIIlIllllllIlIIllIlIlIlI.IIIllIllIlIlllllllIlIlIII()Z -> net/minecraft/world/WorldProvider.isSkyColored
+ORDER-INFERRED IlIIIIllIlIlIIIlIIIllIIlI.IlllIIIlIlllIllIlIIlllIlI(LIIlIlIlIlIllIlIllIIllIIII;)V -> net/minecraft/scoreboard/Scoreboard.func_96522_a
+ORDER-INFERRED IlIIIIllIlIlIIIlIIIllIIlI.IIIIllIlIIIllIlllIlllllIl(LIIlIlIlIlIllIlIllIIllIIII;)V -> net/minecraft/scoreboard/Scoreboard.func_96532_b
+ORDER-INFERRED IlIIIIllIlIlIIIlIIIllIIlI.IIIIllIIllIIIIllIllIIIlIl(LIIlIlIlIlIllIlIllIIllIIII;)V -> net/minecraft/scoreboard/Scoreboard.func_96533_c
+ORDER-INFERRED IlIIIIllIlIlIIIlIIIllIIlI.lIIIIIIIIIlIllIIllIlIIlIl(LlIIllllIllIIllIlIlllIllIl;)V -> net/minecraft/scoreboard/Scoreboard.broadcastTeamCreated
+ORDER-INFERRED IlIIIIllIlIlIIIlIIIllIIlI.IlllIIIlIlllIllIlIIlllIlI(LlIIllllIllIIllIlIlllIllIl;)V -> net/minecraft/scoreboard/Scoreboard.broadcastTeamRemoved
+ORDER-INFERRED IlIIIIllIlIlIIIlIIIllIIlI.IIIIllIlIIIllIlllIlllllIl(LlIIllllIllIIllIlIlllIllIl;)V -> net/minecraft/scoreboard/Scoreboard.func_96513_c
+ORDER-INFERRED IlIIIIlIIIlIIlIlIIlIlIllI.lIIIIlIIllIIlIIlIIIlIIllI()V -> net/minecraft/tileentity/TileEntityEnderChest.func_145969_a
+ORDER-INFERRED IlIIIIlIIIlIIlIlIIlIlIllI.IIIIllIIllIIIIllIllIIIlIl()V -> net/minecraft/tileentity/TileEntityEnderChest.func_145970_b
+ORDER-INFERRED lllIIllIIIIlIIllllllIIIll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockButton.isOpaqueCube
+ORDER-INFERRED lllIIllIIIIlIIllllllIIIll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockButton.renderAsNormalBlock
+ORDER-INFERRED IlIlIlllIlIIlIlIllIllIIlI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockWeb.isOpaqueCube
+ORDER-INFERRED IlIlIlllIlIIlIlIllIllIIlI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockWeb.renderAsNormalBlock
+ORDER-INFERRED IIIlIIIIIlIlIllllIlIIIlII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockRedstoneWire.isOpaqueCube
+ORDER-INFERRED IIIlIIIIIlIlIllllIlIIIlII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockRedstoneWire.renderAsNormalBlock
+ORDER-INFERRED llIlllIlIllIIIIIIIlIlllIl.lIIIIllIIlIlIllIIIlIllIlI(I)I -> net/minecraft/block/BlockPressurePlateWeighted.getPowerFromMeta
+ORDER-INFERRED llIlllIlIllIIIIIIIlIlllIl.IlllIllIlIIIIlIIlIIllIIIl(I)I -> net/minecraft/block/BlockPressurePlateWeighted.getMetaFromPower
+ORDER-INFERRED lIIlIIllIlIllllIIlIlIllll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockBeacon.isOpaqueCube
+ORDER-INFERRED lIIlIIllIlIllllIIlIlIllll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockBeacon.renderAsNormalBlock
+ORDER-INFERRED lIIIllllIIlIIIllllIllllII.lIIIIIIIIIlIllIIllIlIIlIl(LIIIlIlllIlIllIIlIIIIIIllI;F)V -> net/minecraft/client/renderer/entity/RendererLivingEntity.renderEquippedItems
+ORDER-INFERRED lIIIllllIIlIIIllllIllllII.lIIIIlIIllIIlIIlIIIlIIllI(LIIIlIlllIlIllIIlIIIIIIllI;F)V -> net/minecraft/client/renderer/entity/RendererLivingEntity.preRenderCallback
+ORDER-INFERRED IIlIlIlIlllIllIIIllIIIlIl.IlllIIIlIlllIllIlIIlllIlI()I -> net/minecraft/entity/item/EntityMinecartFurnace.getMinecartType
+ORDER-INFERRED IIlIlIlIlllIllIIIllIIIlIl.lIIIIIllllIIIIlIlIIIIlIlI()I -> net/minecraft/entity/item/EntityMinecartFurnace.getDefaultDisplayTileData
+ORDER-INFERRED IlllIIIllIlIIlIllIIlIlllI.IIllIllIlIIlllllIlIIIlIll()Z -> net/minecraft/entity/EntityLiving.isAIEnabled
+ORDER-INFERRED IlllIIIllIlIIlIllIIlIlllI.IIIlllIllIlIIllIIllIlIlll()Z -> net/minecraft/entity/EntityLiving.canBeSteered
+ORDER-INFERRED lllIllllllIIIIlIIIlIIllIl.lIIIIIIIIIlIllIIllIlIIlIl(LlIIllllIllIIllIlIlllIllIl;)V -> net/minecraft/scoreboard/ServerScoreboard.broadcastTeamCreated
+ORDER-INFERRED lllIllllllIIIIlIIIlIIllIl.IlllIIIlIlllIllIlIIlllIlI(LlIIllllIllIIllIlIlllIllIl;)V -> net/minecraft/scoreboard/ServerScoreboard.broadcastTeamRemoved
+ORDER-INFERRED lllIllllllIIIIlIIIlIIllIl.IIIIllIlIIIllIlllIlllllIl(LlIIllllIllIIllIlIlllIllIl;)V -> net/minecraft/scoreboard/ServerScoreboard.func_96513_c
+ORDER-INFERRED llllIIllIllIllllIlllIIlIl.lIIIIIIIIIlIllIIllIlIIlIl()I -> net/minecraft/client/renderer/texture/Stitcher$Holder.getWidth
+ORDER-INFERRED llllIIllIllIllllIlllIIlIl.IlllIIIlIlllIllIlIIlllIlI()I -> net/minecraft/client/renderer/texture/Stitcher$Holder.getHeight
+ORDER-INFERRED IlIIIIIIllIIlIllIllIlIIll.lIIIIIIIIIlIllIIllIlIIlIl()D -> net/minecraft/dispenser/IPosition.getX
+ORDER-INFERRED IlIIIIIIllIIlIllIllIlIIll.IlllIIIlIlllIllIlIIlllIlI()D -> net/minecraft/dispenser/IPosition.getY
+ORDER-INFERRED IlIIIIIIllIIlIllIllIlIIll.IIIIllIlIIIllIlllIlllllIl()D -> net/minecraft/dispenser/IPosition.getZ
+ORDER-INFERRED lIIIlIIIllIllllIIlIlIIIlI.lIIIIlIIllIIlIIlIIIlIIllI(J)V -> net/minecraft/world/storage/DerivedWorldInfo.incrementTotalWorldTime
+ORDER-INFERRED lIIIlIIIllIllllIIlIlIIIlI.lIIIIIIIIIlIllIIllIlIIlIl(J)V -> net/minecraft/world/storage/DerivedWorldInfo.setWorldTime
+ORDER-INFERRED lIIIlIIIllIllllIIlIlIIIlI.lIIIIlIIllIIlIIlIIIlIIllI(Z)V -> net/minecraft/world/storage/DerivedWorldInfo.setThundering
+ORDER-INFERRED lIIIlIIIllIllllIIlIlIIIlI.lIIIIIIIIIlIllIIllIlIIlIl(Z)V -> net/minecraft/world/storage/DerivedWorldInfo.setRaining
+ORDER-INFERRED lIIIlIIIllIllllIIlIlIIIlI.IlllIIIlIlllIllIlIIlllIlI(Z)V -> net/minecraft/world/storage/DerivedWorldInfo.setServerInitialized
+ORDER-INFERRED lIlIllIIIIIlllIlllIIIllIl.lIIIIlIIllIIlIIlIIIlIIllI(LlIlIllIIIIIlllIlllIIIllIl;IIILIIlllllllIlllIIllllIIlIll;I)V -> net/minecraft/crash/CrashReportCategory.addBlockInfo
+ORDER-INFERRED lllIlIIIllIllIIIIlIlllIIl.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/effect/EntityLightningBolt.readEntityFromNBT
+ORDER-INFERRED lllIlIIIllIllIIIIlIlllIIl.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/effect/EntityLightningBolt.writeEntityToNBT
+ORDER-INFERRED IIlllIIIlllllIIllIllIllll.IIIIllIlIIIllIlllIlllllIl()Z -> net/minecraft/server/integrated/IntegratedServer.canStructuresSpawn
+ORDER-INFERRED IIlllIIIlllllIIllIllIllll.lIIIIllIIlIlIllIIIlIllIlI()Z -> net/minecraft/server/integrated/IntegratedServer.func_152363_m
+ORDER-INFERRED IIlllIIIlllllIIllIllIllll.llIlIlIllIlIIlIlllIllIIlI()Z -> net/minecraft/server/integrated/IntegratedServer.isDedicatedServer
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIllIlIlllIIlIIllIIlIIlII:D -> net/minecraft/block/Block.minX
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IIIlIIlIlIIIlllIIlIllllll:D -> net/minecraft/block/Block.maxZ
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IIIIllIlIIIllIlllIlllllIl()I -> net/minecraft/block/Block.getLightValue
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IlIlllIIIIllIllllIllIIlIl()I -> net/minecraft/block/Block.getRenderType
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lllIIIIIlIllIlIIIllllllII()I -> net/minecraft/block/Block.getRenderBlockPass
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/Block.getSelectedBoundingBoxFromPool
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IlllIIIlIlllIllIlIIlllIlI(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/Block.getCollisionBoundingBoxFromPool
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIlIIllIIlIIlIIIlIIllI(LIIIIIIllIlIIIIlIlllIllllI;IIILjava/util/Random;)V -> net/minecraft/block/Block.updateTick
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;IIILjava/util/Random;)V -> net/minecraft/block/Block.randomDisplayTick
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIlIIllIIlIIlIIIlIIllI(LIIIIIIllIlIIIIlIlllIllllI;IIII)V -> net/minecraft/block/Block.onBlockDestroyedByPlayer
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IIIIllIlIIIllIlllIlllllIl(LIIIIIIllIlIIIIlIlllIllllI;IIII)V -> net/minecraft/block/Block.onPostBlockPlaced
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IIIIllIIllIIIIllIllIIIlIl(LIIIIIIllIlIIIIlIlllIllllI;IIII)V -> net/minecraft/block/Block.onBlockPreDestroy
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IIIIllIlIIIllIlllIlllllIl(LIIIIIIllIlIIIIlIlllIllllI;III)V -> net/minecraft/block/Block.onBlockAdded
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIllIIlIlIllIIIlIllIlI(LIIIIIIllIlIIIIlIlllIllllI;III)V -> net/minecraft/block/Block.fillWithRain
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIlIIllIIlIIlIIIlIIllI(LlIllIIIIlllllIIlIllIIIIII;)Z -> net/minecraft/block/Block.isVecInsideYZBounds
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIIIIIIlIllIIllIlIIlIl(LlIllIIIIlllllIIlIllIIIIII;)Z -> net/minecraft/block/Block.isVecInsideXZBounds
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IlllIIIlIlllIllIlIIlllIlI(LlIllIIIIlllllIIlIllIIIIII;)Z -> net/minecraft/block/Block.isVecInsideXYBounds
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIlIIllIIlIIlIIIlIIllI(LIIIIIIllIlIIIIlIlllIllllI;IIILlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/block/Block.onEntityWalking
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;IIILlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/block/Block.onEntityCollidedWithBlock
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.lIIIIIllllIIIIlIlIIIIlIlI()D -> net/minecraft/block/Block.getBlockBoundsMinX
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IllIllIIIlIIlllIIIllIllII()D -> net/minecraft/block/Block.getBlockBoundsMaxZ
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IIIIllIlIIIllIlllIlllllIl(LlIIllIIIllIIIIllIllIIllIl;IIII)I -> net/minecraft/block/Block.isProvidingWeakPower
+ORDER-INFERRED IIlllllllIlllIIllllIIlIll.IIIIllIIllIIIIllIllIIIlIl(LlIIllIIIllIIIIllIllIIllIl;IIII)I -> net/minecraft/block/Block.isProvidingStrongPower
+ORDER-INFERRED IllllIlllIlIlIlllIIIlIlll.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureStart.func_143022_a
+ORDER-INFERRED IllllIlllIlIlIlllIIIlIlll.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureStart.func_143017_b
+ORDER-INFERRED llIlllIlllllIlIIIlIIlIIII.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/boss/EntityDragonPart.readEntityFromNBT
+ORDER-INFERRED llIlllIlllllIlIIIlIIlIIII.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/boss/EntityDragonPart.writeEntityToNBT
+ORDER-INFERRED IIIIIlIllIIIlIlllIllIIllI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockBasePressurePlate.isOpaqueCube
+ORDER-INFERRED IIIIIlIllIIIlIlllIllIIllI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockBasePressurePlate.renderAsNormalBlock
+ORDER-INFERRED IIIIIlIllIIIlIlllIllIIllI.lIIIIllIIlIlIllIIIlIllIlI(I)I -> net/minecraft/block/BlockBasePressurePlate.getPowerFromMeta
+ORDER-INFERRED IIIIIlIllIIIlIlllIllIIllI.IlllIllIlIIIIlIIlIIllIIIl(I)I -> net/minecraft/block/BlockBasePressurePlate.getMetaFromPower
+ORDER-INFERRED lIlIIIIIlIlIlIlIIlIllIIII.IlllIIIlIlllIllIlIIlllIlI(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockCake.getCollisionBoundingBoxFromPool
+ORDER-INFERRED lIlIIIIIlIlIlIlIIlIllIIII.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockCake.getSelectedBoundingBoxFromPool
+ORDER-INFERRED lIlIIIIIlIlIlIlIIlIllIIII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockCake.renderAsNormalBlock
+ORDER-INFERRED lIlIIIIIlIlIlIlIIlIllIIII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockCake.isOpaqueCube
+ORDER-INFERRED lIIlIIIIlIIIIIllIIIIlIIll.lIIIIlIIllIIlIIlIIIlIIllI(II)V -> net/minecraft/client/gui/GuiButton.mouseReleased
+ORDER-INFERRED lIIlIIIIlIIIIIllIIIIlIIll.lIIIIIIIIIlIllIIllIlIIlIl(II)V -> net/minecraft/client/gui/GuiButton.drawButtonForegroundLayer
+ORDER-INFERRED lIIIIllIlIIllIlIIIlllIlIl.lIIIIlIIllIIlIIlIIIlIIllI(III)V -> net/minecraft/client/renderer/RenderGlobal.markBlockForUpdate
+ORDER-INFERRED lIIIIllIlIIllIlIIIlllIlIl.lIIIIIIIIIlIllIIllIlIIlIl(III)V -> net/minecraft/client/renderer/RenderGlobal.markBlockForRenderUpdate
+ORDER-INFERRED lllIlIIllllIIllIIIIllIlIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockEnderChest.isOpaqueCube
+ORDER-INFERRED lllIlIIllllIIllIIIIllIlIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockEnderChest.renderAsNormalBlock
+ORDER-INFERRED lIIIlIIllIlIlIIIlllllllIl.lIllIllIlIIllIllIlIlIIlIl()V -> net/minecraft/entity/item/EntityMinecartContainer.markDirty
+ORDER-INFERRED lIIIlIIllIlIlIIIlllllllIl.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/entity/item/EntityMinecartContainer.openChest
+ORDER-INFERRED lIIIlIIllIlIlIIIlllllllIl.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/entity/item/EntityMinecartContainer.closeChest
+ORDER-INFERRED lIIllIlIIlIIllIIlIIIIIllI.lIIlIlIllIIlIIIlIIIlllIII()F -> net/minecraft/entity/Entity.getEyeHeight
+ORDER-INFERRED lIIllIlIIlIIllIIlIIIIIllI.IlIIllIIIlllIIIIlIIIIlIll()F -> net/minecraft/entity/Entity.getCollisionBorderSize
+ORDER-INFERRED lIIllIlIIlIIllIIlIIIIIllI.IIIIlIllIIIIIIlIIIIIlllll()F -> net/minecraft/entity/Entity.getRotationYawHead
+ORDER-INFERRED lIIllIlIIlIIllIIlIIIIIllI.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/Entity.readEntityFromNBT
+ORDER-INFERRED lIIllIlIIlIIllIIlIIIIIllI.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/Entity.writeEntityToNBT
+ORDER-INFERRED IIIlllllIlIIllIIIlIlIIIll.IIIlllllIIlIlIIIllllllIII:D -> net/minecraft/client/renderer/EntityRenderer.cameraYaw
+ORDER-INFERRED IIIlllllIlIIllIIIlIlIIIll.lIlIlIIIIllIlllIlIIlllIlI:D -> net/minecraft/client/renderer/EntityRenderer.cameraPitch
+ORDER-INFERRED IIIlllllIlIIllIIIlIlIIIll.IlllIllIlIIIIlIIlIIllIIIl:[F -> net/minecraft/client/renderer/EntityRenderer.rainXCoords
+ORDER-INFERRED IIIlllllIlIIllIIIlIlIIIll.IlIlllIIIIllIllllIllIIlIl:[F -> net/minecraft/client/renderer/EntityRenderer.rainYCoords
+ORDER-INFERRED lllIlIIIIllllIlIIllIIlIII.lIIIIlIIllIIlIIlIIIlIIllI()Ljava/lang/String; -> net/minecraft/world/storage/WorldInfo$2.call
+ORDER-INFERRED IIIlllIIIIIlIllIIIIIIIlll.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/WorldSavedData.readFromNBT
+ORDER-INFERRED IIIlllIIIIIlIllIIIIIIIlll.IlllIIIlIlllIllIlIIlllIlI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/WorldSavedData.writeToNBT
+ORDER-INFERRED lIlIIIIIlIIIIIIlIIIIIIlll.IIllIIIlIllllIIIllIllllII()D -> net/minecraft/entity/passive/EntityHorse.func_110245_cM
+ORDER-INFERRED lIlIIIIIlIIIIIIlIIIIIIlll.llIllIIIIIIIIIIlIlllIIIll()D -> net/minecraft/entity/passive/EntityHorse.func_110203_cN
+ORDER-INFERRED IlllIlIIIIllllIlIllIllllI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockFenceGate.isOpaqueCube
+ORDER-INFERRED IlllIlIIIIllllIlIllIllllI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockFenceGate.renderAsNormalBlock
+ORDER-INFERRED lIllllllIlllIllIIlIIIlIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockHopper.renderAsNormalBlock
+ORDER-INFERRED lIllllllIlllIllIIlIIIlIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockHopper.isOpaqueCube
+ORDER-INFERRED llIlIllIlIIllIIlIIlIlIIll.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureNetherBridgePieces$Piece.readStructureFromNBT
+ORDER-INFERRED llIlIllIlIIllIIlIIlIlIIll.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureNetherBridgePieces$Piece.writeStructureToNBT
+ORDER-INFERRED IlIlIIlIlIllIlIIIllIIIIIl.lIIIIIIIIIlIllIIllIlIIlIl:D -> net/minecraft/dispenser/PositionImpl.y
+ORDER-INFERRED IlIlIIlIlIllIlIIIllIIIIIl.IlllIIIlIlllIllIlIIlllIlI:D -> net/minecraft/dispenser/PositionImpl.z
+ORDER-INFERRED IlIlIIlIlIllIlIIIllIIIIIl.IlllIIIlIlllIllIlIIlllIlI()D -> net/minecraft/dispenser/PositionImpl.getY
+ORDER-INFERRED IlIlIIlIlIllIlIIIllIIIIIl.IIIIllIlIIIllIlllIlllllIl()D -> net/minecraft/dispenser/PositionImpl.getZ
+ORDER-INFERRED lIllIIIlIllllIIIIlIlIIIlI.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockTorch.isOpaqueCube
+ORDER-INFERRED lIllIIIlIllllIIIIlIlIIIlI.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockTorch.renderAsNormalBlock
+ORDER-INFERRED lIllllIIIIlIlIlllllllIIII.llIlIlIIIIIIIlllIIIllIlll()Ljava/lang/String; -> net/minecraft/entity/passive/EntityChicken.getHurtSound
+ORDER-INFERRED lIllllIIIIlIlIlllllllIIII.IllIIIIIIlIlIlllllllIIllI()Ljava/lang/String; -> net/minecraft/entity/passive/EntityChicken.getDeathSound
+ORDER-INFERRED IlIlIIlIIIIIIlIIlIIlIIIll.IlllIIIlIlllIllIlIIlllIlI()F -> net/minecraft/entity/item/EntityExpBottle.getGravityVelocity
+ORDER-INFERRED IlIlIIlIIIIIIlIIlIIlIIIll.IIIIllIlIIIllIlllIlllllIl()F -> net/minecraft/entity/item/EntityExpBottle.func_70182_d
+ORDER-INFERRED IlIlIIlIIIIIIlIIlIIlIIIll.IIIIllIIllIIIIllIllIIIlIl()F -> net/minecraft/entity/item/EntityExpBottle.func_70183_g
+ORDER-INFERRED llIIIIIIllllIIIIlllIlllIl.IllIIlIIlllllIllIIIlllIII:I -> net/minecraft/client/gui/GuiMainMenu.field_92021_u
+ORDER-INFERRED llIIIIIIllllIIIIlllIlllIl.lIlIlIllIIIIIIIIllllIIllI:I -> net/minecraft/client/gui/GuiMainMenu.field_92020_v
+ORDER-INFERRED llIIIIIIllllIIIIlllIlllIl.IlllIIlllIIIIllIIllllIlIl:I -> net/minecraft/client/gui/GuiMainMenu.field_92019_w
+ORDER-INFERRED IIIIllIllIlllIlllIlIIIlII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockTripWireHook.isOpaqueCube
+ORDER-INFERRED IIIIllIllIlllIlllIlIIIlII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockTripWireHook.renderAsNormalBlock
+ORDER-INFERRED IIllIIllIlllIlIlIllllIIII.IIIIlIIIlllllllllIlllIlll()LlIIlllIIIlIllllllIlIlIIII; -> net/minecraft/block/BlockCarrot.getSeed
+ORDER-INFERRED IIllIIllIlllIlIlIllllIIII.IlIllllIIIlIllllIIIIIllII()LlIIlllIIIlIllllllIlIlIIII; -> net/minecraft/block/BlockCarrot.getCrop
+ORDER-INFERRED lIIllllllllIIlllIlIIIIlIl.llllIlIlIlllllIllIIllIIIl()Ljava/lang/String; -> net/minecraft/entity/monster/EntitySpider.getLivingSound
+ORDER-INFERRED lIIllllllllIIlllIlIIIIlIl.llIlIlIIIIIIIlllIIIllIlll()Ljava/lang/String; -> net/minecraft/entity/monster/EntitySpider.getHurtSound
+ORDER-INFERRED IIlIlIIIIllIlIllIlIIlIlII.lIIIIlIIllIIlIIlIIIlIIllI()Ljava/lang/String; -> net/minecraft/world/storage/WorldInfo$8.call
+ORDER-INFERRED lIIIlIllIIIlIlIIllIlIIlII.lIIIIIIIIIlIllIIllIlIIlIl()Z -> net/minecraft/block/material/MaterialTransparent.isSolid
+ORDER-INFERRED lIIIlIllIIIlIlIIllIlIIlII.IlllIIIlIlllIllIlIIlllIlI()Z -> net/minecraft/block/material/MaterialTransparent.blocksLight
+ORDER-INFERRED lIIIlIllIIIlIlIIllIlIIlII.IIIIllIlIIIllIlllIlllllIl()Z -> net/minecraft/block/material/MaterialTransparent.blocksMovement
+ORDER-INFERRED lIlllIllllllIlIllIIlIlIII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockReed.isOpaqueCube
+ORDER-INFERRED lIlllIllllllIlIllIIlIlIII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockReed.renderAsNormalBlock
+ORDER-INFERRED IlIlIIIIIIIIIIlllIIllIlll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockBed.renderAsNormalBlock
+ORDER-INFERRED IlIlIIIIIIIIIIlllIIllIlll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockBed.isOpaqueCube
+ORDER-INFERRED lIllIIIIlllllIlIlIIllIIIl.lIIIIlIIllIIlIIlIIIlIIllI()Ljava/lang/String; -> net/minecraft/world/storage/WorldInfo$7.call
+ORDER-INFERRED IIIIIIllIlIIIIlIlllIllllI.IIIllIllIlIlllllllIlIlIII(III)V -> net/minecraft/world/World.markBlockForUpdate
+ORDER-INFERRED IIIIIIllIlIIIIlIlllIllllI.IlIlllIIIIllIllllIllIIlIl(III)V -> net/minecraft/world/World.markBlockForRenderUpdate
+ORDER-INFERRED IIIIIIllIlIIIIlIlllIllllI.IlllIIIlIlllIllIlIIlllIlI(LlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/world/World.onEntityAdded
+ORDER-INFERRED IIIIIIllIlIIIIlIlllIllllI.IIIIllIlIIIllIlllIlllllIl(LlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/world/World.onEntityRemoved
+ORDER-INFERRED IIIIIIllIlIIIIlIlllIllllI.lIIIIIIIIIlIllIIllIlIIlIl(IIILIIlllllllIlllIIllllIIlIll;II)V -> net/minecraft/world/World.scheduleBlockUpdateWithPriority
+ORDER-INFERRED IIIIIIllIlIIIIlIlllIllllI.IlllIIIlIlllIllIlIIlllIlI(IIILIIlllllllIlllIIllllIIlIll;II)V -> net/minecraft/world/World.func_147446_b
+ORDER-INFERRED IlIlIIlllIlIlllIllllllIII.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/tileentity/TileEntityDispenser.openChest
+ORDER-INFERRED IlIlIIlllIlIlllIllllllIII.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/tileentity/TileEntityDispenser.closeChest
+ORDER-INFERRED IllIlllllIllIlIlIIIlIIlII.IIIIllIlIIIllIlllIlllllIl()V -> net/minecraft/world/storage/SaveHandlerMP.checkSessionLock
+ORDER-INFERRED IllIlllllIllIlIlIIIlIIlII.lIIIIlIIllIIlIIlIIIlIIllI()V -> net/minecraft/world/storage/SaveHandlerMP.flush
+ORDER-INFERRED IIIIIIllllIIlllIlllIIIlII.IlllIIIlIlllIllIlIIlllIlI(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockLadder.getCollisionBoundingBoxFromPool
+ORDER-INFERRED IIIIIIllllIIlllIlllIIIlII.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;III)LIlIllIIlIlIllIlIllllllllI; -> net/minecraft/block/BlockLadder.getSelectedBoundingBoxFromPool
+ORDER-INFERRED IIIIIIllllIIlllIlllIIIlII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockLadder.isOpaqueCube
+ORDER-INFERRED IIIIIIllllIIlllIlllIIIlII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockLadder.renderAsNormalBlock
+ORDER-INFERRED lllIIIIIIIIIllIlllIlIllll.lIIIIlIIllIIlIIlIIIlIIllI(DDDDDDFD)V -> net/minecraft/client/renderer/RenderBlocks.renderPistonRodUD
+ORDER-INFERRED lllIIIIIIIIIllIlllIlIllll.lIIIIIIIIIlIllIIllIlIIlIl(DDDDDDFD)V -> net/minecraft/client/renderer/RenderBlocks.renderPistonRodSN
+ORDER-INFERRED lllIIIIIIIIIllIlllIlIllll.IlllIIIlIlllIllIlIIlllIlI(DDDDDDFD)V -> net/minecraft/client/renderer/RenderBlocks.renderPistonRodEW
+ORDER-INFERRED lIlIIllIIlIIIIIlIllIllllI.IIIIllIIllIIIIllIllIIIlIl()Ljava/lang/String; -> net/minecraft/util/ChatComponentText.getChatComponentText_TextValue
+ORDER-INFERRED lIlIIllIIlIIIIIlIllIllllI.IlIlIIIlllIIIlIlllIlIllIl()Ljava/lang/String; -> net/minecraft/util/ChatComponentText.getUnformattedTextForChat
+ORDER-INFERRED lIIlllIIIlIllllllIlIlIIII.lIIIIlIIllIIlIIlIIIlIIllI(LlIlIlIlIlIllllIlllIIIlIlI;LIIIIIIllIlIIIIlIlllIllllI;LlIllIIIIlIIlIllIIIlIlIlll;)LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/item/Item.onItemRightClick
+ORDER-INFERRED lIIlllIIIlIllllllIlIlIIII.lIIIIIIIIIlIllIIllIlIIlIl(LlIlIlIlIlIllllIlllIIIlIlI;LIIIIIIllIlIIIIlIlllIllllI;LlIllIIIIlIIlIllIIIlIlIlll;)LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/item/Item.onItemUseFinish
+ORDER-INFERRED lIIlIIIIIIllIIlllIIIIlIII.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockEndPortal.isOpaqueCube
+ORDER-INFERRED lIIlIIIIIIllIIlllIIIIlIII.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockEndPortal.renderAsNormalBlock
+ORDER-INFERRED IIIIlllIlllIlllIlIIlIlIII.IlllIIllIlllllIIIlIllIIII()Z -> net/minecraft/entity/passive/EntityWaterMob.canBreatheUnderwater
+ORDER-INFERRED IIIIlllIlllIlllIlIIlIlIII.IlIlIIIlllIlIllIlIIIlllIl()Z -> net/minecraft/entity/passive/EntityWaterMob.canDespawn
+ORDER-INFERRED lIIIIllllIllIlIIIIIIIlllI.IlllIIIlIlllIllIlIIlllIlI(Ljava/lang/String;)I -> net/minecraft/command/PlayerSelector.getDefaultMinimumRange
+ORDER-INFERRED lIIIIllllIllIlIIIIIIIlllI.IIIIllIlIIIllIlllIlllllIl(Ljava/lang/String;)I -> net/minecraft/command/PlayerSelector.getDefaultMaximumRange
+ORDER-INFERRED lIIIIllllIllIlIIIIIIIlllI.IlIlIIIlllIIIlIlllIlIllIl(Ljava/lang/String;)I -> net/minecraft/command/PlayerSelector.getDefaultMinimumLevel
+ORDER-INFERRED lIllllIIIlllIIllllIIlIIIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockRailBase.isOpaqueCube
+ORDER-INFERRED lIllllIIIlllIIllllIIlIIIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockRailBase.renderAsNormalBlock
+ORDER-INFERRED lIllIIIIlIIlIllIIIlIlIlll.lIIIIIIIIIlIllIIllIlIIlIl(III)V -> net/minecraft/entity/player/EntityPlayer.displayGUIAnvil
+ORDER-INFERRED lIllIIIIlIIlIllIIIlIlIlll.lIIIIlIIllIIlIIlIIIlIIllI(III)V -> net/minecraft/entity/player/EntityPlayer.displayGUIWorkbench
+ORDER-INFERRED lIllIIIIlIIlIllIIIlIlIlll.lIIIIIIlIIllIlIlIllIIIIll()LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/entity/player/EntityPlayer.getCurrentEquippedItem
+ORDER-INFERRED lIllIIIIlIIlIllIIIlIlIlll.IllIIIllIlIIlIllIIIllllIl()LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/entity/player/EntityPlayer.getHeldItem
+ORDER-INFERRED lIllIIIIlIIlIllIIIlIlIlll.lIIIIIIIIIlIllIIllIlIIlIl(LlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/entity/player/EntityPlayer.onCriticalHit
+ORDER-INFERRED lIllIIIIlIIlIllIIIlIlIlll.IlllIIIlIlllIllIlIIlllIlI(LlIIllIlIIlIIllIIlIIIIIllI;)V -> net/minecraft/entity/player/EntityPlayer.onEnchantmentCritical
+ORDER-INFERRED lllIlllIlIllIIlIlIIIlIIII.IIIlIIlIlIIIlllIIlIllllll:Z -> net/minecraft/client/renderer/texture/TextureAtlasSprite.useAnisotropicFiltering
+ORDER-INFERRED lllIlllIlIllIIlIlIIIlIIII.lIIIIlIIllIIlIIlIIIlIIllI(D)F -> net/minecraft/client/renderer/texture/TextureAtlasSprite.getInterpolatedU
+ORDER-INFERRED lllIlllIlIllIIlIlIIIlIIII.lIIIIIIIIIlIllIIllIlIIlIl(D)F -> net/minecraft/client/renderer/texture/TextureAtlasSprite.getInterpolatedV
+ORDER-INFERRED IIIlIIlllIllllIlIllllIlIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockChest.isOpaqueCube
+ORDER-INFERRED IIIlIIlllIllllIlIllllIlIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockChest.renderAsNormalBlock
+ORDER-INFERRED IIllIlllIIlllllIlllIIIlIl.lIIIIlIIllIIlIIlIIIlIIllI(LlIlIllllllllIlIIIllIIllII;)V -> net/minecraft/network/Packet.readPacketData
+ORDER-INFERRED IIllIlllIIlllllIlllIIIlIl.lIIIIIIIIIlIllIIllIlIIlIl(LlIlIllllllllIlIIIllIIllII;)V -> net/minecraft/network/Packet.writePacketData
+ORDER-INFERRED llllIllllIIlllIlIlIIlIlll.llllIlIlIlllllIllIIllIIIl()Ljava/lang/String; -> net/minecraft/entity/monster/EntityGolem.getLivingSound
+ORDER-INFERRED llllIllllIIlllIlIlIIlIlll.llIlIlIIIIIIIlllIIIllIlll()Ljava/lang/String; -> net/minecraft/entity/monster/EntityGolem.getHurtSound
+ORDER-INFERRED llllIllllIIlllIlIlIIlIlll.IllIIIIIIlIlIlllllllIIllI()Ljava/lang/String; -> net/minecraft/entity/monster/EntityGolem.getDeathSound
+ORDER-INFERRED llIIllIlllIIllIlIlIIlllll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockPistonBase.isOpaqueCube
+ORDER-INFERRED llIIllIlllIIllIlIlIIlllll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockPistonBase.renderAsNormalBlock
+ORDER-INFERRED lllIIllIlIIlIIlllllIIIllI.lIIIIIIIIIlIllIIllIlIIlIl()I -> net/minecraft/enchantment/Enchantment.getMinLevel
+ORDER-INFERRED lllIIllIlIIlIIlllllIIIllI.IlllIIIlIlllIllIlIIlllIlI()I -> net/minecraft/enchantment/Enchantment.getMaxLevel
+ORDER-INFERRED lllIIllIlIIlIIlllllIIIllI.lIIIIlIIllIIlIIlIIIlIIllI(LIIIlIlllIlIllIIlIIIIIIllI;LlIIllIlIIlIIllIIlIIIIIllI;I)V -> net/minecraft/enchantment/Enchantment.func_151368_a
+ORDER-INFERRED lllIIllIlIIlIIlllllIIIllI.lIIIIIIIIIlIllIIllIlIIlIl(LIIIlIlllIlIllIIlIIIIIIllI;LlIIllIlIIlIIllIIlIIIIIllI;I)V -> net/minecraft/enchantment/Enchantment.func_151367_b
+ORDER-INFERRED IIlIIlIIIIIllIlIlIlIIIIIl.IlllIIIlIlllIllIlIIlllIlI()F -> net/minecraft/entity/projectile/EntityPotion.getGravityVelocity
+ORDER-INFERRED IIlIIlIIIIIllIlIlIlIIIIIl.IIIIllIlIIIllIlllIlllllIl()F -> net/minecraft/entity/projectile/EntityPotion.func_70182_d
+ORDER-INFERRED IIlIIlIIIIIllIlIlIlIIIIIl.IIIIllIIllIIIIllIllIIIlIl()F -> net/minecraft/entity/projectile/EntityPotion.func_70183_g
+ORDER-INFERRED IllIIlIlIlIllllIIlIIIIIll.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockLever.isOpaqueCube
+ORDER-INFERRED IllIIlIlIlIllllIIlIIIIIll.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockLever.renderAsNormalBlock
+ORDER-INFERRED llIllIIlIlIIllIlIIIlIlIII.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/tileentity/TileEntityBrewingStand.openChest
+ORDER-INFERRED llIllIIlIlIIllIlIIIlIlIII.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/tileentity/TileEntityBrewingStand.closeChest
+ORDER-INFERRED lIIlllllIlIlIlllIIllIlIll.IlllIIIlIlllIllIlIIlllIlI()I -> net/minecraft/entity/item/EntityMinecartHopper.getMinecartType
+ORDER-INFERRED lIIlllllIlIlIlllIIllIlIll.IIIIllIIllIIIIllIllIIIlIl()I -> net/minecraft/entity/item/EntityMinecartHopper.getSizeInventory
+ORDER-INFERRED IIIlIIIlIIIlllIIllllIIlII.lIllIllIlIIllIllIlIlIIlIl()V -> net/minecraft/inventory/InventoryCraftResult.markDirty
+ORDER-INFERRED IIIlIIIlIIIlllIIllllIIlII.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/inventory/InventoryCraftResult.openChest
+ORDER-INFERRED IIIlIIIlIIIlllIIllllIIlII.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/inventory/InventoryCraftResult.closeChest
+ORDER-INFERRED lIlIlIlIlIllllIlllIIIlIlI.lIIIIlIIllIIlIIlIIIlIIllI(LIIIIIIllIlIIIIlIlllIllllI;LlIllIIIIlIIlIllIIIlIlIlll;)LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/item/ItemStack.useItemRightClick
+ORDER-INFERRED lIlIlIlIlIllllIlllIIIlIlI.lIIIIIIIIIlIllIIllIlIIlIl(LIIIIIIllIlIIIIlIlllIllllI;LlIllIIIIlIIlIllIIIlIlIlll;)LlIlIlIlIlIllllIlllIIIlIlI; -> net/minecraft/item/ItemStack.onItemUseFinish
+ORDER-INFERRED lIlIlIlIlIllllIlllIIIlIlI.lIIIIllIIlIlIllIIIlIllIlI()I -> net/minecraft/item/ItemStack.getCurrentDurability
+ORDER-INFERRED lIlIlIlIlIllllIlllIIIlIlI.IlllIllIlIIIIlIIlIIllIIIl()I -> net/minecraft/item/ItemStack.getMetadata
+ORDER-INFERRED IIlllIllIllllIIlIllIIIIIl.llIlIIIllIIIIlllIlIIIIIlI()V -> net/minecraft/tileentity/TileEntityFurnace.openChest
+ORDER-INFERRED IIlllIllIllllIIlIllIIIIIl.lIllIlIlllIIlIIllIIlIIlII()V -> net/minecraft/tileentity/TileEntityFurnace.closeChest
+ORDER-INFERRED IIIlIIIllIIIlIlllIlIIIlII.IIIIllIlIIIllIlllIlllllIl()V -> net/minecraft/world/storage/ISaveHandler.checkSessionLock
+ORDER-INFERRED IIIlIIIllIIIlIlllIlIIIlII.lIIIIlIIllIIlIIlIIIlIIllI()V -> net/minecraft/world/storage/ISaveHandler.flush
+ORDER-INFERRED llIIIllIIllIIIllIlllIlllI.lIIIIlIIllIIlIIlIIIlIIllI(LlIIlllIllllIIlIlIllllIIII;Z)V -> net/minecraft/entity/boss/BossStatus.setBossStatus
+ORDER-INFERRED IIIllIllllIIllIIlIlIllIII.lIIIIlIIllIIlIIlIIIlIIllI()Ljava/lang/String; -> net/minecraft/world/storage/WorldInfo$9.call
+ORDER-INFERRED lllIlIlllIlIIllllllIIIlll.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureComponent.writeStructureToNBT
+ORDER-INFERRED lllIlIlllIlIIllllllIIIlll.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/world/gen/structure/StructureComponent.readStructureFromNBT
+ORDER-INFERRED IIlllIlIlIIIlIIIlIlIlIIIl.lIIIIIIIIIlIllIIllIlIIlIl(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/item/EntityBoat.writeEntityToNBT
+ORDER-INFERRED IIlllIlIlIIIlIIIlIlIlIIIl.lIIIIlIIllIIlIIlIIIlIIllI(LIlIIIllIIlIIlllIllllIIIIl;)V -> net/minecraft/entity/item/EntityBoat.readEntityFromNBT
+ORDER-INFERRED llIIllIllIIllIIllllIlllIl.IlllIIlllIIIIllIIllllIlIl()D -> net/minecraft/tileentity/IHopper.getXPos
+ORDER-INFERRED llIIllIllIIllIIllllIlllIl.IllllIllllIlIIIlIIIllllll()D -> net/minecraft/tileentity/IHopper.getYPos
+ORDER-INFERRED llIIllIllIIllIIllllIlllIl.IllIIlllIllIlIllIlIIIIIII()D -> net/minecraft/tileentity/IHopper.getZPos
+ORDER-INFERRED llllIIlIIIlIlIIIIIlIIIIII.IIIIllIlIIIllIlllIlllllIl()Z -> net/minecraft/block/material/MaterialLiquid.blocksMovement
+ORDER-INFERRED llllIIlIIIlIlIIIIIlIIIIII.lIIIIIIIIIlIllIIllIlIIlIl()Z -> net/minecraft/block/material/MaterialLiquid.isSolid
+ORDER-INFERRED lIllIlIIIIlIlIlIlIIllIlIl.llIlIIIlIIIIlIlllIlIIIIll()Z -> net/minecraft/block/BlockPistonExtension.isOpaqueCube
+ORDER-INFERRED lIllIlIIIIlIlIlIlIIllIlIl.IlllIllIlIIIIlIIlIIllIIIl()Z -> net/minecraft/block/BlockPistonExtension.renderAsNormalBlock
+FAMILY CONFLICT [IIIIIIIIIIIlIIIllllIllllI.IlllIIIlIlllIllIlIIlllIlI()V, IIIIIlllIlIIIIIllIlIlIIll.IlllIIIlIlllIllIlIIlllIlI()V, IIIIlIIIllIllllIIlIIIlIII.IlllIIIlIlllIllIlIIlllIlI()V, IIIIlIIIlllllllllIlllIlll.IlllIIIlIlllIllIlIIlllIlI()V, IIIlIIIIIIllIIIIllIIIIlII.IlllIIIlIlllIllIlIIlllIlI()V, IIIlIIIIIlIIllIlIllllIlII.IlllIIIlIlllIllIlIIlllIlI()V, IIIlllllIIlIlIIIllllllIII.IlllIIIlIlllIllIlIIlllIlI()V, IIlIIllIIIlIIlIIIIIllllII.IlllIIIlIlllIllIlIIlllIlI()V, IIllIlIIlIllIIIIIlIIIIlII.IlllIIIlIlllIllIlIIlllIlI()V, IIllllllIIIIllIllllIlIlIl.IlllIIIlIlllIllIlIIlllIlI()V, IlIIlIlIlIIIIIIlllIIllllI.IlllIIIlIlllIllIlIIlllIlI()V, IlIlIIIIIllIlIlIIllIlIIIl.IlllIIIlIlllIllIlIIlllIlI()V, IlIlllIlllIIlIIIlllIlIlll.IlllIIIlIlllIllIlIIlllIlI()V, IlIllllIllllllllIIIlIIlII.IlllIIIlIlllIllIlIIlllIlI()V, IllIIIlIIIIlllIIIlIlIllll.IlllIIIlIlllIllIlIIlllIlI()V, IllIlIIIlIlIlIIIIlIlIllll.IlllIIIlIlllIllIlIIlllIlI()V, IllIlIIllIlIIlIIIIIIIIlIl.IlllIIIlIlllIllIlIIlllIlI()V, IllIlllllIllIIIlIlIIlIlIl.IlllIIIlIlllIllIlIIlllIlI()V, IlllIIIIllIlIIIlllIIIIllI.IlllIIIlIlllIllIlIIlllIlI()V, IlllIlIllIllllllllllIlIlI.IlllIIIlIlllIllIlIIlllIlI()V, IllllIIlIIlIIIllIlllllIII.IlllIIIlIlllIllIlIIlllIlI()V, IllllIlIIllIIlIlllllIIIIl.IlllIIIlIlllIllIlIIlllIlI()V, IlllllIllIIIllIIIllIllIII.IlllIIIlIlllIllIlIIlllIlI()V, lIIIlIlIIllIIlllIIIlIIllI.IlllIIIlIlllIllIlIIlllIlI()V, lIIIlllIlIlllIIIIIIIIIlII.IlllIIIlIlllIllIlIIlllIlI()V, lIIlIlIIlIlIlIIlIlIlllIIl.IlllIIIlIlllIllIlIIlllIlI()V, lIIllllIlIlllIIIllIIIllIl.IlllIIIlIlllIllIlIIlllIlI()V, lIIllllIlllIlllllIIlIIIIl.IlllIIIlIlllIllIlIIlllIlI()V, lIlIIIllIIlllllllIIlllIlI.IlllIIIlIlllIllIlIIlllIlI()V, lIlIllIIIllIIIIIIIIIlIlIl.IlllIIIlIlllIllIlIIlllIlI()V, llIIIIIIllllIIIIlllIlllIl.IlllIIIlIlllIllIlIIlllIlI()V, llIIIlIlIIlIlIIlIllIllIll.IlllIIIlIlllIllIlIIlllIlI()V, llIIlIllIllllIlIllIlIlIII.IlllIIIlIlllIllIlIIlllIlI()V, llIIlllIIIlllIlIllIIllIll.IlllIIIlIlllIllIlIIlllIlI()V, llllllIIIlIIIllIlIIIIlIll.IlllIIIlIlllIllIlIIlllIlI()V, llllllIlllllIIIlIllllIIII.IlllIIIlIlllIllIlIIlllIlI()V, llllllllIIIIlIIllllIllIII.IlllIIIlIlllIllIlIIlllIlI()V] votes={updateScreen=31, initGui=1}
+FAMILY CONFLICT [HitFixMenu.lIIIIIIIIIlIllIIllIlIIlIl(III)V, IIIIIIIIIIIlIIIllllIllllI.lIIIIIIIIIlIllIIllIlIIlIl(III)V, IIIIIlllllIIlIllIlIlIlIll.lIIIIIIIIIlIllIIllIlIIlIl(III)V, IIIlllllIIlIlIIIllllllIII.lIIIIIIIIIlIllIIllIlIIlIl(III)V, IllIlIIIlIlIlIIIIlIlIllll.lIIIIIIIIIlIllIIllIlIIlIl(III)V, IllIlllllIllIIIlIlIIlIlIl.lIIIIIIIIIlIllIIllIlIIlIl(III)V, IlllIlIllIllllllllllIlIlI.lIIIIIIIIIlIllIIllIlIIlIl(III)V, com/gtnewhorizons/angelica/client/gui/AtlasPackScreen.lIIIIIIIIIlIllIIllIlIIlIl(III)V, com/gtnewhorizons/angelica/client/gui/DynamicLightsEntityScreen.lIIIIIIIIIlIllIIllIlIIlIl(III)V, com/gtnewhorizons/angelica/debug/screen/DebugOptionsScreen.lIIIIIIIIIlIllIIllIlIIlIl(III)V, lIIIlllIIIlIIIIIlIIIIIIII.lIIIIIIIIIlIllIIllIlIIlIl(III)V, lIIlIlIIlIlIlIIlIlIlllIIl.lIIIIIIIIIlIllIIllIlIIlIl(III)V, llIIIlIlIIlIlIIlIllIllIll.lIIIIIIIIIlIllIIllIlIIlIl(III)V, llIIlIllIllllIlIllIlIlIII.lIIIIIIIIIlIllIIllIlIIlIl(III)V, llllllIIIlIIIllIlIIIIlIll.lIIIIIIIIIlIllIIllIlIIlIl(III)V, net/coderbot/iris/gui/screen/ShaderPackScreen.lIIIIIIIIIlIllIIllIlIIlIl(III)V] votes={mouseReleased=7, mouseMovedOrUp=2}
+METHOD COLLISION in IIIlIllllIllIIlIlllIIllIl: getLocationCape()Lnet/minecraft/util/ResourceLocation; family IIlllIIIIIIlllIllIlIlIlII.IllIIIIIIIlIlIllllIIllIII()LIIllIIlIllIIlllIlIllIIIlI; getLocationCape -> getLocationCape_2
+METHOD COLLISION in IIIlllllIIIllllIIlIllIIII: remove(Ljava/lang/Object;)Z family IIIlllllIIIllllIIlIllIIII.lIIIIIIIIIlIllIIllIlIIlIl(Ljava/lang/Object;)Z remove -> remove_2
+METHOD COLLISION in IlIlIIIlllIIIlIlllIlIllIl: getName()Ljava/lang/String; family IlIlIIIlllIIIlIlllIlIllIl.lIIIIlIIllIIlIIlIIIlIIllI()Ljava/lang/String; getName -> getName_2
+METHOD COLLISION in IlIlIllIlllllllIIIlIlllll: setIconHeight(I)V family lllIlllIlIllIIlIlIIIlIIII.IIIIllIIllIIIIllIllIIIlIl(I)V setIconHeight -> setIconHeight_2
+METHOD COLLISION in com/prupe/mcpatcher/ctm/GeneratedCTMAtlasSprite: hasCustomLoader(Lnet/minecraft/client/resources/IResourceManager;Lnet/minecraft/util/ResourceLocation;)Z family lllIlllIlIllIIlIlIIIlIIII.lIIIIlIIllIIlIIlIIIlIIllI(LllIllIllIllIIIIlIlllllIlI;LIIllIIlIllIIlllIlIllIIIlI;)Z hasCustomLoader -> hasCustomLoader_2
+METHOD COLLISION in com/prupe/mcpatcher/ctm/GeneratedCTMAtlasSprite: load(Lnet/minecraft/client/resources/IResourceManager;Lnet/minecraft/util/ResourceLocation;)Z family lllIlllIlIllIIlIlIIIlIIII.lIIIIIIIIIlIllIIllIlIIlIl(LllIllIllIllIIIIlIlllllIlI;LIIllIIlIllIIlllIlIllIIIlI;)Z load -> load_2
+METHOD COLLISION in lIIIlIllIIIlIIIIllIllIIIl: updateWeather()V family lIIIlIllIIIlIIIIllIllIIIl.IlIlIIIlllIIIlIlllIlIllIl()V updateWeather -> updateWeather_2
+FIELD COLLISION IIIIIlIIIlIlIIlIIllllllII.IIIIllIIllIIIIllIllIIIlIl:[LIIIIIlIIIlIlIIlIIllllllII; $VALUES -> $VALUES_2
+FIELD COLLISION IlllIIIllIlIIlIllIIlIlllI.lIIlIlIllIIlIIIlIIIlllIII:I numTicksToChaseTarget -> numTicksToChaseTarget_2
+FIELD COLLISION IIIIlIllIIIIlllIlllIIIIII.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IIIIllIIIIIlIlIlllIIllIll.IIIIllIIllIIIIllIllIIIlIl:[LIIIIllIIIIIlIlIlllIIllIll; $VALUES -> $VALUES_2
+FIELD COLLISION IIIlIIlllllIllIIllIllllIl.lIIIIlIIllIIlIIlIIIlIIllI:LlllIIIlIlIIIlllIlIIllIllI; this$0 -> this$0_2
+FIELD COLLISION IIIlIlIIllllIlllllllIIlll.IIIllIllIlIlllllllIlIlIII:[LIIIlIlIIllllIlllllllIIlll; $VALUES -> $VALUES_2
+FIELD COLLISION IIIlIllIllIlllllIIlIlllll.IlIlIIIlllIIIlIlllIlIllIl:[LIIIlIllIllIlllllIIlIlllll; $VALUES -> $VALUES_2
+FIELD COLLISION IIlllIIIIIIlllIllIlIlIlII.IIIIllIlIIIllIlllIlllllIl:LIIllIIlIllIIlllIlIllIIIlI; locationCape -> locationCape_2
+FIELD COLLISION IIIllIIIIlllIIlIIllIIlIIl.llIIlllIIIIlllIllIlIlllIl:F mouseSensitivity -> mouseSensitivity_2
+FIELD COLLISION IIIllIIIIlllIIlIIllIIlIIl.IIIlllIIIllIllIlIIIIIIlII:Z viewBobbing -> viewBobbing_2
+FIELD COLLISION IIIllIIlIIlIIIIIlIllIIIIl.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IIIlllIIllllIIIIIIIIllllI.lIIIIlIIllIIlIIlIIIlIIllI:Lorg/apache/logging/log4j/Logger; logger -> logger_2
+FIELD COLLISION IIIlllllIlIIllIIIlIlIIIll.IllIIIIllllllIlllllIlIlll:Z cloudFog -> cloudFog_2
+FIELD COLLISION IIIlllllIlIIllIIIlIlIIIll.lIIlIIllIIIIIlIllIIIIllII:I debugViewDirection -> debugViewDirection_2
+FIELD COLLISION IIlIIIIIlIlIIIlIIIIlIlIlI.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IIlIIIlIIIIIlIllIlIIlllII.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IIlIIllIIIllllllIlIIlllll.lIIIIIIIIIlIllIIllIlIIlIl:LlIIIllIllIllIlllIlIIlIlII; mc -> mc_2
+FIELD COLLISION IIlIlIIIlIllIlllllllIlllI.IIIlIIllllIIllllllIlIIIll:I GL_LINK_STATUS -> GL_LINK_STATUS_2
+FIELD COLLISION IIlIlIIIlIllIlllllllIlllI.lIIIIIllllIIIIlIlIIIIlIlI:I GL_VERTEX_SHADER -> GL_VERTEX_SHADER_2
+FIELD COLLISION IIlIlIllIIllllllIIIllIllI.IlIlIIIlllIIIlIlllIlIllIl:Lorg/apache/logging/log4j/Logger; logger -> logger_2
+FIELD COLLISION IIlIlIllllIllllIIIIlllllI.IIIIllIIllIIIIllIllIIIlIl:[LIIlIlIllllIllllIIIIlllllI; $VALUES -> $VALUES_2
+FIELD COLLISION IIllIlIIIlllllIIllllIllll.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IIllIlIllIlIllIllIllIllII.IIIIllIIllIIIIllIllIIIlIl:[LIIllIlIllIlIllIllIllIllII; $VALUES -> $VALUES_2
+FIELD COLLISION IIllIlllIIlllllIllIIIllII.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IIlllIIIlllllIIllIllIllll.lIIIIllIIlIlIllIIIlIllIlI:Lorg/apache/logging/log4j/Logger; logger -> logger_2
+FIELD COLLISION IIlllIIlIIIlllIIIIlIlllIl.IlllIllIlIIIIlIIlIIllIIIl:[LIIlllIIlIIIlllIIIIlIlllIl; $VALUES -> $VALUES_2
+FIELD COLLISION IIlllllIllIlIIIIlIIIlllII.IlIIlllIIlIlIIIlIlllllIll:Z isShaking -> isShaking_2
+FIELD COLLISION IlIIIIIlIllIIIllIIlllllII.IIIlIIllllIIllllllIlIIIll:[LIlIIIIIlIllIIIllIIlllllII; $VALUES -> $VALUES_2
+FIELD COLLISION lIlIIlllIIlIIllIlIIIIlIlI.lllIlIIllllIIIIlIllIlIIII:Ljava/util/TreeSet; pendingTickListEntriesTreeSet -> pendingTickListEntriesTreeSet_2
+FIELD COLLISION lIlIIlllIIlIIllIlIIIIlIlI.lIIIIlllIIlIlllllIlIllIII:Ljava/util/List; pendingTickListEntriesThisTick -> pendingTickListEntriesThisTick_2
+FIELD COLLISION lIlIIlllIIlIIllIlIIIIlIlI.IlIIIIllIIIIIlllIIlIIlllI:Lorg/apache/logging/log4j/Logger; logger -> logger_2
+FIELD COLLISION IlIIIllllIlllllIIlIlllllI.llIIlllIIIIlllIllIlIlllIl:[LIlIIIllllIlllllIIlIlllllI; $VALUES -> $VALUES_2
+FIELD COLLISION lIlIIlIlIlIIllIIlIIlIlllI.lIIIIlIIllIIlIIlIIIlIIllI:LlIIIllIllIllIlllIlIIlIlII; mc -> mc_2
+FIELD COLLISION IlIIllllIIllllIIllIIlIIlI.lIIIIlIIllIIlIIlIIIlIIllI:LlllIIIlIlIIIlllIlIIllIllI; this$0 -> this$0_2
+FIELD COLLISION IlIlIIlIIlllIlIlllIIlIIII.lIIIIlIIllIIlIIlIIIlIIllI:LlllIIIlIlIIIlllIlIIllIllI; this$0 -> this$0_2
+FIELD COLLISION IlIlIIlIllllIllIIlIlIllII.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IlIlIlIIlIlIlIlllIlllIIII.IlllIIIlIlllIllIlIIlllIlI:I chunkZPos -> chunkZPos_2
+FIELD COLLISION lIlllllIllllIIlIIIlllllll.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IlIlIlIIllIIllllIIIlllIll.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_3
+FIELD COLLISION lllIlllIlIllIIlIlIIIlIIII.lIIIIIllllIIIIlIlIIIIlIlI:Z rotated -> rotated_2
+FIELD COLLISION IllIIIIIIlIIlIIllIllIIIIl.IlIlIIIlllIIIlIlllIlIllIl:LIllIIIIIIlIIlIIllIllIIIIl; TWITCH_USER_INFO -> TWITCH_USER_INFO_2
+FIELD COLLISION IllIIlIIlIlIIllllIIIlIlII.IlIlIIIlllIIIlIlllIlIllIl:Ljava/lang/String; name -> name_2
+FIELD COLLISION IllIIlIIlIlIIllllIIIlIlII.IllIIIIIIIlIlIllllIIllIII:[LIllIIlIIlIlIIllllIIIlIlII; $VALUES -> $VALUES_2
+FIELD COLLISION IllIlllIlllIIllllIlIlIIIl.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_3
+FIELD COLLISION IllIllllIIllIlIIIllIIIlll.lIIIIIIIIIlIllIIllIlIIlIl:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IlllIIllIIlIlIIIIllllllII.IIIIllIIllIIIIllIllIIIlIl:[LIlllIIllIIlIlIIIIllllllII; $VALUES -> $VALUES_2
+FIELD COLLISION lllIIIlIlIIIlllIlIIllIllI.IlIIlIIIIlIIIIllllIIlIllI:J serialVersionUID -> serialVersionUID_3
+FIELD COLLISION IlllllIlIlllllllllIllIIlI.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION IllllllllIIlIlIIIlllIlIII.IllIIIIIIIlIlIllllIIllIII:[LIllllllllIIlIlIIIlllIlIII; $VALUES -> $VALUES_2
+FIELD COLLISION lIllIIlIIIIlIIllllIllllll.lIIIIllIIlIlIllIIIlIllIlI:I normal -> normal_2
+FIELD COLLISION lIllIIlIIIIlIIllllIllllll.IlllIllIlIIIIlIIlIIllIIIl:Z isDrawing -> isDrawing_2
+FIELD COLLISION lIIIIllIlIIllIlIIIlllIlIl.lIIIIIIlIIllllllIIIlIlIIl:I worldRenderersCheckIndex -> worldRenderersCheckIndex_2
+FIELD COLLISION lIIIIllIlIIllIlIIIlllIlIl.IllIIIIllllllIlllllIlIlll:I renderDistanceChunks -> renderDistanceChunks_2
+FIELD COLLISION lIIIIllIlIIllIlIIIlllIlIl.IIlIlllllIIIlIIllIllIlIlI:I renderEntitiesStartupCounter -> renderEntitiesStartupCounter_2
+FIELD COLLISION lIIIlIIIIIIlIIllllIIlIlII.IlIlIIIlllIIIlIlllIlIllIl:[LlIIIlIIIIIIlIIllllIIlIlII; $VALUES -> $VALUES_2
+FIELD COLLISION lIIIllIIllllIIIlllIlIlIll.lIIIIIIIIIlIllIIllIlIIlIl:Lorg/apache/logging/log4j/Marker; logMarkerPackets -> logMarkerPackets_2
+FIELD COLLISION lIIIllIllIllIlllIlIIlIlII.IIIIllIlIIIllIlllIlllllIl:LllIlllIlIIIllllIlllIIlIII; currentServerData -> currentServerData_2
+FIELD COLLISION lIIIllIllIllIlllIlIIlIlII.lIlIlIllIIIIIIIIllllIIllI:Z refreshTexturePacksScheduled -> refreshTexturePacksScheduled_2
+FIELD COLLISION lIIIllIllIllIlllIlIIlIlII.IIIlllllIIlIlIIIllllllIII:J systemTime -> systemTime_2
+FIELD COLLISION lIIlIIlllIIllIlIllllIllll.IlIlIIIlllIIIlIlllIlIllIl:[LlIIlIIlllIIllIlIllllIllll; $VALUES -> $VALUES_2
+FIELD COLLISION lIIlIlIIIIIlIlllIIIIlllll.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION lIIlIlIlllIllIlIIIllllIII.llIIlllIIIIlllIllIlIlllIl:[LlIIlIlIlllIllIlIIIllllIII; $VALUES -> $VALUES_2
+FIELD COLLISION lIIlIlIllllllIlIlIIIIIIIl.IllIIIIIIIlIlIllllIIllIII:[LlIIlIlIllllllIlIlIIIIIIIl; $VALUES -> $VALUES_2
+FIELD COLLISION lIIllllIllIlllllIIllIllIl.lIIIIlIIllIIlIIlIIIlIIllI:Ljava/util/Set; defaultResourceDomains -> defaultResourceDomains_2
+FIELD COLLISION lIlIIIIlllIlIIllIIIlllIll.IIIIIIlIlIlIllllllIlllIlI:F posY -> posY_2
+FIELD COLLISION lIlIIIIlllIlIIllIIIlllIll.lIIlIIllIIIIIlIllIIIIllII:Z bidiFlag -> bidiFlag_2
+FIELD COLLISION lIlIIIIlllIlIIllIIIlllIll.IlIlIIIlllIIIlIlllIlIllIl:Z randomStyle -> randomStyle_2
+FIELD COLLISION lIlIlllIlIlllIIIIllIIIlII.IllIIIIIIIlIlIllllIIllIII:[LlIlIlllIlIlllIIIIllIIIlII; $VALUES -> $VALUES_2
+FIELD COLLISION lIlIlllIllIlIllIIIlllIlII.IIIlllIIIllIllIlIIIIIIlII:[F SIN_TABLE -> SIN_TABLE_2
+FIELD COLLISION lIllIlIIlIIIlIlllIIIIIIII.lIIIIIIIIIlIllIIllIlIIlIl:Lorg/apache/logging/log4j/Logger; logger -> logger_2
+FIELD COLLISION lIlllIIlllIllIlllIIllllIl.IIIIllIIllIIIIllIllIIIlIl:LlIIIllIllIllIlllIlIIlIlII; mc -> mc_2
+FIELD COLLISION lIllllIlIIIIIlIllIlllIlII.IlIlIIIlllIIIlIlllIlIllIl:[LlIllllIlIIIIIlIllIlllIlII; $VALUES -> $VALUES_2
+FIELD COLLISION llIIIIIIllIlllIIlIlIlIlIl.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_3
+FIELD COLLISION llIIIlIIllIIlllllIIllIIlI.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION llIIlIIlIIIIIIlIIllllllIl.IllIIlllIllIlIllIlIIIIIII:[LllIIlIIlIIIIIIlIIllllllIl; $VALUES -> $VALUES_2
+FIELD COLLISION llIlIIIllIIllIIlllIIIllIl.IIIIllIlIIIllIlllIlllllIl:Lorg/slf4j/Logger; LOGGER -> LOGGER_2
+FIELD COLLISION lllIIllIllIllIIIIIlIlIlII.IIlIIllIIIllllIIlllIllIIl:Z isWaitingOnOcclusionQuery -> isWaitingOnOcclusionQuery_2
+FIELD COLLISION llIlIIlIIllIllIlIIIIlllII.IIIllIllIlIlllllllIlIlIII:[LllIlIIlIIllIllIlIIIIlllII; $VALUES -> $VALUES_2
+FIELD COLLISION llIlIllIllllllIlllllllIII.IllIIIIIIIlIlIllllIIllIII:[LllIlIllIllllllIlllllllIII; $VALUES -> $VALUES_2
+FIELD COLLISION llIllIlIIlIIllIIIIlIlllII.lIlIllIlIlIIIllllIlIllIll:Ljava/lang/String; name -> name_2
+FIELD COLLISION llIlllIIlIIIIIIlIllllllll.IlIlIIIlllIIIlIlllIlIllIl:[LllIlllIIlIIIIIIlIllllllll; $VALUES -> $VALUES_2
+FIELD COLLISION llIlllIlIIIllllIlllIIlIII.IIIIllIlIIIllIlllIlllllIl:Ljava/lang/String; populationInfo -> populationInfo_2
+FIELD COLLISION llIlllIlIIIllllIlllIIlIII.lIIlIlIllIIlIIIlIIIlllIII:Z lanServer -> lanServer_2
+FIELD COLLISION lllIIIIIllllIIIIllIIIllll.lIIIIlIIllIIlIIlIIIlIIllI:LlIIIllIllIllIlllIlIIlIlII; mc -> mc_2
+FIELD COLLISION lllIIIIIllllIIIIllIIIllll.lIIIIIIIIIlIllIIllIlIIlIl:LIIllIIlIllIIlllIlIllIIIlI; RES_ITEM_GLINT -> RES_ITEM_GLINT_2
+FIELD COLLISION lllIIlIlllIIlIIIIllIIlIlI.lllIlIIIllIIlIIlIlIllIIlI:Z wasSneaking -> wasSneaking_2
+FIELD COLLISION lllIlIIIIIlIlllIIIlllIIll.IIIIllIlIIIllIlllIlllllIl:Lorg/slf4j/Logger; LOGGER -> LOGGER_2
+FIELD COLLISION llllIlIllIlIllIlIIIIIlIlI.lIIIIIllllIIIIlIlIIIIlIlI:I mipmapLevels -> mipmapLevels_2
+FIELD COLLISION llllIllIlllIIIlIIllIIIlII.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION llllIllllIlIIllIIIIIIIIll.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+FIELD COLLISION lllllIlIlIlIllIIlllIIIIll.lIIIIlIIllIIlIIlIIIlIIllI:LlllIIIlIlIIIlllIlIIllIllI; this$0 -> this$0_2
+FIELD COLLISION llllllIIllIlIIlIIIlllIIlI.IIIllIllIlIlllllllIlIlIII:[LllllllIIllIlIIlIIIlllIIlI; $VALUES -> $VALUES_2
+FIELD COLLISION lllllllIllIIlIlIlIllIIlII.lIIIIlIIllIIlIIlIIIlIIllI:J serialVersionUID -> serialVersionUID_2
+RESERVED IIlIlIIIlIllIlllllllIlllI lastBrightnessX F F com/gtnewhorizons/angelica/mixins/early/angelica/startup/MixinInitGLStateManager : field IIlIlIIIlIllIlllllllIlllI.lIIlllIIlIlllllllllIIIIIl:F lastBrightnessX -> lastBrightnessX_2
+RESERVED IIlIlIIIlIllIlllllllIlllI lastBrightnessY F F com/gtnewhorizons/angelica/mixins/early/angelica/startup/MixinInitGLStateManager : field IIlIlIIIlIllIlllllllIlllI.lIllIllIlIIllIllIlIlIIlIl:F lastBrightnessY -> lastBrightnessY_2
+RESERVED llllIlIllIlIllIlIIIIIlIlI skipFirst Z F com/gtnewhorizons/angelica/mixins/early/notfine/interpolatedtexturemap/MixinTextureMap : field llllIlIllIlIllIlIIIIIlIlI.lIIlIIllIIIIIlIllIIIIllII:Z skipFirst -> skipFirst_2
+RESERVED lllIIIIIIIIIllIlllIlIllll getInstance ()LlllIIIIIIIIIllIlllIlIllll; M com/gtnewhorizons/angelica/rendering/ClipPlaneTestRenderer : method family lllIIIIIIIIIllIlllIlIllll.IIIIllIlIIIllIlllIlllllIl()LlllIIIIIIIIIllIlllIlIllll; getInstance -> getInstance_2
+RESERVED llllIlIllIlIllIlIIIIIlIlI setTextureEntry (Ljava/lang/String;LlllIlllIlIllIIlIlIIIlIIII;)Z M com/prupe/mcpatcher/mal/tile/TileLoader : method family llllIlIllIlIllIlIIIIIlIlI.lIIIIlIIllIIlIIlIIIlIIllI(Ljava/lang/String;LlllIlllIlIllIIlIlIIIlIIII;)Z setTextureEntry -> setTextureEntry_2
+RESOURCE CHANGED at_cb.tsv
+RESOURCE CHANGED mixins.angelica.refmap.json
+RESOURCE CHANGED mixins.gtnhlib.refmap.json
+STRING cbloader/CBAgent$1.transform: "lIIIllIllIllIlllIlIIlIlII" -> "net/minecraft/client/Minecraft"
+STRING cbloader/CBAgent.MC (constant): "lIIIllIllIllIlllIlIIlIlII" -> "net/minecraft/client/Minecraft"
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/glsm/redirect/GLSMRedirector.transformClassNode: net.minecraft.client.renderer.OpenGlHelper
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/glsm/redirect/GLSMRedirector.<clinit>: net/minecraft/client/renderer/OpenGlHelper
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: Lnet/minecraft/client/renderer/Tessellator;
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: net/minecraft/client/renderer/Tessellator
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: Lnet/minecraft/client/renderer/Tessellator;
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: net/minecraft/client/renderer/Tessellator
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: Lnet/minecraft/client/renderer/Tessellator;
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: Lnet/minecraft/client/renderer/Tessellator;
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/TileEntityMarkerTransform.isTileEntity: net/minecraft/tileentity/TileEntity
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/TileEntityMarkerTransform.markersFor: net/minecraft/tileentity/TileEntity
+STRING NEWNAME-STRING jss/notfine/asm/RenderBlocksTransformer.transform: net.minecraft.client.renderer.RenderBlocks
+STRING NEWNAME-STRING jss/notfine/asm/WorldRendererTransformer.transform: net.minecraft.client.renderer.WorldRenderer
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/client/renderer/RenderBlocks
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/block/Block
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/world/IBlockAccess
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/client/renderer/WorldRenderer
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/entity/EntityLivingBase
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/glsm/redirect/GLSMRedirector.transformClassNode: net.minecraft.client.renderer.OpenGlHelper
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/glsm/redirect/GLSMRedirector.<clinit>: net/minecraft/client/renderer/OpenGlHelper
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: Lnet/minecraft/client/renderer/Tessellator;
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: net/minecraft/client/renderer/Tessellator
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: Lnet/minecraft/client/renderer/Tessellator;
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: net/minecraft/client/renderer/Tessellator
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: Lnet/minecraft/client/renderer/Tessellator;
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/FieldLevelTessellatorTransformer.injectLocalTessellatorAndReplaceFieldUsage: Lnet/minecraft/client/renderer/Tessellator;
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/fml/compat/transformers/generic/TileEntityNullGuardTransformer.injectGetTileEntityNullGuard: net/minecraft/world/IBlockAccess
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/rfb/AngelicaRfbPlugin.makeTransformers: net.minecraft.world.World
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/CeleritasBlockTransform.isVanillaBlockSubclass: net/minecraft/block/Block
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/CeleritasBlockTransform.transformClassNode: net/minecraft/block/Block
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/CeleritasBlockTransform.<clinit>: net/minecraft/block/IGrowable
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/CeleritasBlockTransform.<clinit>: net/minecraft/block/ITileEntityProvider
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/CeleritasBlockTransform.<clinit>: net/minecraft/block/BlockEventData
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/CeleritasBlockTransform.<clinit>: net/minecraft/block/BlockSourceImpl
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/IsbrhTessellatorAbuseTransform.transformClassNode: net/minecraft/client/renderer/Tessellator
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/TileEntityMarkerTransform.isTileEntity: net/minecraft/tileentity/TileEntity
+STRING NEWNAME-STRING com/gtnewhorizons/angelica/loading/shared/transformers/TileEntityMarkerTransform.markersFor: net/minecraft/tileentity/TileEntity
+STRING NEWNAME-STRING jss/notfine/asm/RenderBlocksTransformer.transform: net.minecraft.client.renderer.RenderBlocks
+STRING NEWNAME-STRING jss/notfine/asm/WorldRendererTransformer.transform: net.minecraft.client.renderer.WorldRenderer
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/client/renderer/RenderBlocks
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/block/Block
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/world/IBlockAccess
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/client/renderer/WorldRenderer
+STRING NEWNAME-STRING jss/notfine/asm/mappings/NamerSrg.setNamesSrg: net/minecraft/entity/EntityLivingBase
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/fml/transformers/BlockIconTransformer.<init>: net/minecraft/block/Block
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/fml/transformers/BlockIconTransformer.transform: net.minecraft.block.Block
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/fml/transformers/BlockIconTransformer.transform: net/minecraft/block/Block
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/fml/transformers/BlockIconTransformer.transform: net/minecraft/block/Block
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/fml/transformers/FMLTessellatorTransformerWrapper.transform: net.minecraft.client.renderer.Tessellator
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/rfb/GTNHLibRfbPlugin.makeTransformers: net.minecraft.world.World
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/rfb/transformers/RFBTessellatorTransformerWrapper.shouldTransformClass: net.minecraft.client.renderer.Tessellator
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/shared/transformers/TessellatorRedirector.<init>: net/minecraft/client/renderer/Tessellator
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/shared/transformers/TessellatorRedirector.getTransformerExclusions: net.minecraft.client.renderer.Tessellator
+STRING NEWNAME-STRING com/gtnewhorizon/gtnhlib/core/shared/transformers/TessellatorRedirector.transformClassNode: net/minecraft/client/renderer/Tessellator
+STRING cbloader/hooks/HookTransformer.transform: "lIIIllIllIllIlllIlIIlIlII" -> "net/minecraft/client/Minecraft"
+STRING cbloader/hooks/HookTransformer.transform: "IIIlllllIlIIllIIIlIlIIIll" -> "net/minecraft/client/renderer/EntityRenderer"
+STRING cbloader/hooks/HookTransformer.transform: "llllIlIllIlIllIlIIIIIlIlI" -> "net/minecraft/client/renderer/texture/TextureMap"
+STRING cbloader/hooks/HookTransformer.transform: "IIIIlIIIlIIlIIIIlIIIIIIII" -> "net/minecraft/client/gui/GuiIngame"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIllIllIllIlllIlIIlIlII" -> "net/minecraft/client/Minecraft"
+STRING cbloader/hooks/HookTransformer.transform: "IlIIllIlIlIIIllIllIIlIIII" -> "startGame"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIIIllllIIIIlIlIIIIlIlI" -> "runTick"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIIlIIllIIlIIlIIIlIIllI" -> "loadWorld"
+STRING cbloader/hooks/HookTransformer.transform: "(LlIIIlIllIIIlIIIIllIllIIIl;Ljava/lang/String;)V" -> "(Lnet/minecraft/client/multiplayer/WorldClient;Ljava/lang/String;)V"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIllIllIllIlllIlIIlIlII" -> "net/minecraft/client/Minecraft"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIIllIIlIlIllIIIlIllIlI" -> "theWorld"
+STRING cbloader/hooks/HookTransformer.transform: "LlIIIlIllIIIlIIIIllIllIIIl;" -> "Lnet/minecraft/client/multiplayer/WorldClient;"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIllIllIllIlllIlIIlIlII" -> "net/minecraft/client/Minecraft"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIIllIIlIlIllIIIlIllIlI" -> "theWorld"
+STRING cbloader/hooks/HookTransformer.transform: "LlIIIlIllIIIlIIIIllIllIIIl;" -> "Lnet/minecraft/client/multiplayer/WorldClient;"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIIlIIllIIlIIlIIIlIIllI" -> "displayGuiScreen"
+STRING cbloader/hooks/HookTransformer.transform: "(LllIIlIllIllllIlIllIlIlIII;)V" -> "(Lnet/minecraft/client/gui/GuiScreen;)V"
+STRING cbloader/hooks/HookTransformer.transform: "llIIlIllIllllIlIllIlIlIII" -> "net/minecraft/client/gui/GuiScreen"
+STRING cbloader/hooks/HookTransformer.transform: "llllIlIllIlIllIlIIIIIlIlI" -> "net/minecraft/client/renderer/texture/TextureMap"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIIIIIIIlIllIIllIlIIlIl" -> "loadTextureAtlas"
+STRING cbloader/hooks/HookTransformer.transform: "(LllIllIllIllIIIIlIlllllIlI;)V" -> "(Lnet/minecraft/client/resources/IResourceManager;)V"
+STRING cbloader/hooks/HookTransformer.transform: "llllIlIllIlIllIlIIIIIlIlI" -> "net/minecraft/client/renderer/texture/TextureMap"
+STRING cbloader/hooks/HookTransformer.transform: "IIIIlIIIlIIlIIIIlIIIIIIII" -> "net/minecraft/client/gui/GuiIngame"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIIlIIllIIlIIlIIIlIIllI" -> "renderGameOverlay"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIIIIIIIlIllIIllIlIIlIl" -> "updateCameraAndRender"
+STRING cbloader/hooks/HookTransformer.transform: "lIIIIlIIllIIlIIlIIIlIIllI" -> "renderWorld"
+STRING cbloader/hooks/HookTransformer.MC (constant): "lIIIllIllIllIlllIlIIlIlII" -> "net/minecraft/client/Minecraft"
+STRING cbloader/hooks/HookTransformer.ER (constant): "IIIlllllIlIIllIIIlIlIIIll" -> "net/minecraft/client/renderer/EntityRenderer"
+STRING cbloader/hooks/HookTransformer.WORLD_FIELD (constant): "lIIIIllIIlIlIllIIIlIllIlI" -> "theWorld"
+STRING cbloader/hooks/HookTransformer.WORLD_DESC (constant): "LlIIIlIllIIIlIIIIllIllIIIl;" -> "Lnet/minecraft/client/multiplayer/WorldClient;"
+STRING cbloader/hooks/HookTransformer.START_GAME (constant): "IlIIllIlIlIIIllIllIIlIIII" -> "startGame"
+STRING cbloader/hooks/HookTransformer.RUN_TICK (constant): "lIIIIIllllIIIIlIlIIIIlIlI" -> "runTick"
+STRING cbloader/hooks/HookTransformer.LOAD_WORLD (constant): "lIIIIlIIllIIlIIlIIIlIIllI" -> "loadWorld"
+STRING cbloader/hooks/HookTransformer.TM (constant): "llllIlIllIlIllIlIIIIIlIlI" -> "net/minecraft/client/renderer/texture/TextureMap"
+STRING cbloader/hooks/HookTransformer.GI (constant): "IIIIlIIIlIIlIIIIlIIIIIIII" -> "net/minecraft/client/gui/GuiIngame"
+STRING cbloader/hooks/HookTransformer.GUI (constant): "llIIlIllIllllIlIllIlIlIII" -> "net/minecraft/client/gui/GuiScreen"
+STRING cbloader/hooks/HookTransformer.RES (constant): "llIllIllIllIIIIlIlllllIlI" -> "net/minecraft/client/resources/IResourceManager"
+STRING cbloader/hooks/HookTransformer.TM_LOAD (constant): "lIIIIIIIIIlIllIIllIlIIlIl" -> "loadTextureAtlas"
+STRING cbloader/hooks/HookTransformer.DISPLAY_GUI (constant): "lIIIIlIIllIIlIIlIIIlIIllI" -> "displayGuiScreen"
+STRING cbloader/hooks/HookTransformer.GI_OVERLAY (constant): "lIIIIlIIllIIlIIlIIIlIIllI" -> "renderGameOverlay"
+STRING cbloader/hooks/HookTransformer.ER_UPDATE (constant): "lIIIIIIIIIlIllIIllIlIIlIl" -> "updateCameraAndRender"
+STRING cbloader/hooks/HookTransformer.ER_RENDER_WORLD (constant): "lIIIIlIIllIIlIIlIIIlIIllI" -> "renderWorld"
+STRING com/sun/proxy/$Proxy1.<clinit>: "IIllllIlllIlIIIIllIlllIlI" -> "com/cheatbreaker/client/util/cbagent/CBAgentBooleanReference"
+STRING com/sun/proxy/$Proxy2.<clinit>: "IIIlllIIlIIlIIllIIIIIlIll" -> "com/cheatbreaker/client/util/cbagent/CBAgentByteArrayReference"
+STRING com/cheatbreaker/client/custom/FPNav.query: "lIIIIllIIlIlIllIIIlIllIlI" -> "guiTextField"
+STRING com/cheatbreaker/client/custom/FPNav.masterOf: "IIIIllIIllIIIIllIllIIIlIl" -> "list2"
+STRING com/cheatbreaker/client/custom/FPNav.fileOf: "lIIIIIIIIIlIllIIllIlIIlIl" -> "resourcePackFile"
+STRING com/cheatbreaker/client/custom/FPNav.refresh: "IIIllIllIlIlllllllIlIlIII" -> "field_146970_i"
+STRING com/cheatbreaker/client/custom/FPDedupe.pathOf: "lIIIIIIIIIlIllIIllIlIIlIl" -> "resourcePackFile"
+STRING com/cheatbreaker/client/custom/HiddenUi.afterInit: "lIlIlIllIIIIIIIIllllIIllI" -> "buttons"

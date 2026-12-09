@@ -1,0 +1,133 @@
+package net.minecraft.client.renderer.entity;
+
+import net.minecraft.client.renderer.OpenGlHelper;
+import net.minecraft.client.renderer.Tessellator;
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.item.EntityPainting;
+import net.minecraft.util.MathHelper;
+import net.minecraft.util.ResourceLocation;
+import org.lwjgl.opengl.GL11;
+
+public class RenderPainting extends Render {
+   private static final ResourceLocation field_110807_a = new ResourceLocation("textures/painting/paintings_kristoffer_zetterstrand.png");
+
+   public void doRender(EntityPainting par1, double par2, double par3, double par4, float par5, float par6) {
+      GL11.glPushMatrix();
+      GL11.glTranslated(par2, par3, par4);
+      GL11.glRotatef(par5, 0.0F, 1.0F, 0.0F);
+      GL11.glEnable(32826);
+      this.bindEntityTexture(par1);
+      EntityPainting.EnumArt var10 = par1.art;
+      float var11 = 5.3333335F * 0.01171875F;
+      GL11.glScalef(var11, var11, var11);
+      this.func_77010_a(par1, var10.sizeX, var10.sizeY, var10.offsetX, var10.offsetY);
+      GL11.glDisable(32826);
+      GL11.glPopMatrix();
+   }
+
+   public ResourceLocation getEntityTexture(EntityPainting par1) {
+      return field_110807_a;
+   }
+
+   private void func_77010_a(EntityPainting par1, int par2, int par3, int par4, int par5) {
+      float var6 = (float)(-par2) / 2.0F;
+      float var7 = (float)(-par3) / 2.0F;
+      float var8 = 0.055555556F * 9.0F;
+      float var9 = 0.14338236F * 5.230769F;
+      float var10 = 0.027083334F * 30.0F;
+      float var11 = 0.0F;
+      float var12 = 0.8148148F * 0.07670455F;
+      float var13 = 1.3529412F * 0.5543478F;
+      float var14 = 0.11764706F * 6.90625F;
+      float var15 = 0.954023F * 0.0020472514F;
+      float var16 = 0.041503906F * 0.047058824F;
+      float var17 = 0.87890625F * 0.85555553F;
+      float var18 = 0.9878049F * 0.7612365F;
+      float var19 = 0.0F;
+      float var20 = 0.040816326F * 1.53125F;
+
+      for (int var21 = 0; var21 < par2 / 16; var21++) {
+         for (int var22 = 0; var22 < par3 / 16; var22++) {
+            float var23 = var6 + (float)((var21 + 1) * 16);
+            float var24 = var6 + (float)(var21 * 16);
+            float var25 = var7 + (float)((var22 + 1) * 16);
+            float var26 = var7 + (float)(var22 * 16);
+            this.func_77008_a(par1, (var23 + var24) / 2.0F, (var25 + var26) / 2.0F);
+            float var27 = (float)(par4 + par2 - var21 * 16) / (float)256;
+            float var28 = (float)(par4 + par2 - (var21 + 1) * 16) / (float)256;
+            float var29 = (float)(par5 + par3 - var22 * 16) / (float)256;
+            float var30 = (float)(par5 + par3 - (var22 + 1) * 16) / (float)256;
+            Tessellator var31 = Tessellator.instance;
+            var31.startDrawingQuads();
+            var31.setNormal(0.0F, 0.0F, (float)-1);
+            var31.addVertexWithUV((double)var23, (double)var26, (double)(-var8), (double)var28, (double)var29);
+            var31.addVertexWithUV((double)var24, (double)var26, (double)(-var8), (double)var27, (double)var29);
+            var31.addVertexWithUV((double)var24, (double)var25, (double)(-var8), (double)var27, (double)var30);
+            var31.addVertexWithUV((double)var23, (double)var25, (double)(-var8), (double)var28, (double)var30);
+            var31.setNormal(0.0F, 0.0F, 1.0F);
+            var31.addVertexWithUV((double)var23, (double)var25, (double)var8, (double)var9, (double)var11);
+            var31.addVertexWithUV((double)var24, (double)var25, (double)var8, (double)var10, (double)var11);
+            var31.addVertexWithUV((double)var24, (double)var26, (double)var8, (double)var10, (double)var12);
+            var31.addVertexWithUV((double)var23, (double)var26, (double)var8, (double)var9, (double)var12);
+            var31.setNormal(0.0F, 1.0F, 0.0F);
+            var31.addVertexWithUV((double)var23, (double)var25, (double)(-var8), (double)var13, (double)var15);
+            var31.addVertexWithUV((double)var24, (double)var25, (double)(-var8), (double)var14, (double)var15);
+            var31.addVertexWithUV((double)var24, (double)var25, (double)var8, (double)var14, (double)var16);
+            var31.addVertexWithUV((double)var23, (double)var25, (double)var8, (double)var13, (double)var16);
+            var31.setNormal(0.0F, (float)-1, 0.0F);
+            var31.addVertexWithUV((double)var23, (double)var26, (double)var8, (double)var13, (double)var15);
+            var31.addVertexWithUV((double)var24, (double)var26, (double)var8, (double)var14, (double)var15);
+            var31.addVertexWithUV((double)var24, (double)var26, (double)(-var8), (double)var14, (double)var16);
+            var31.addVertexWithUV((double)var23, (double)var26, (double)(-var8), (double)var13, (double)var16);
+            var31.setNormal((float)-1, 0.0F, 0.0F);
+            var31.addVertexWithUV((double)var23, (double)var25, (double)var8, (double)var18, (double)var19);
+            var31.addVertexWithUV((double)var23, (double)var26, (double)var8, (double)var18, (double)var20);
+            var31.addVertexWithUV((double)var23, (double)var26, (double)(-var8), (double)var17, (double)var20);
+            var31.addVertexWithUV((double)var23, (double)var25, (double)(-var8), (double)var17, (double)var19);
+            var31.setNormal(1.0F, 0.0F, 0.0F);
+            var31.addVertexWithUV((double)var24, (double)var25, (double)(-var8), (double)var18, (double)var19);
+            var31.addVertexWithUV((double)var24, (double)var26, (double)(-var8), (double)var18, (double)var20);
+            var31.addVertexWithUV((double)var24, (double)var26, (double)var8, (double)var17, (double)var20);
+            var31.addVertexWithUV((double)var24, (double)var25, (double)var8, (double)var17, (double)var19);
+            var31.draw();
+         }
+      }
+   }
+
+   private void func_77008_a(EntityPainting par1, float par2, float par3) {
+      int var4 = MathHelper.floor_double(par1.posX);
+      int var5 = MathHelper.floor_double(par1.posY + (double)(par3 / (float)16));
+      int var6 = MathHelper.floor_double(par1.posZ);
+      if (par1.hangingDirection == 2) {
+         var4 = MathHelper.floor_double(par1.posX + (double)(par2 / (float)16));
+      }
+
+      if (par1.hangingDirection == 1) {
+         var6 = MathHelper.floor_double(par1.posZ - (double)(par2 / (float)16));
+      }
+
+      if (par1.hangingDirection == 0) {
+         var4 = MathHelper.floor_double(par1.posX - (double)(par2 / (float)16));
+      }
+
+      if (par1.hangingDirection == 3) {
+         var6 = MathHelper.floor_double(par1.posZ + (double)(par2 / (float)16));
+      }
+
+      int var7 = this.renderManager.worldObj.getLightBrightnessForSkyBlocks(var4, var5, var6, 0);
+      int var8 = var7 % 65536;
+      int var9 = var7 / 65536;
+      OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, (float)var8, (float)var9);
+      GL11.glColor3f(1.0F, 1.0F, 1.0F);
+   }
+
+   @Override
+   public ResourceLocation getEntityTexture(Entity par1) {
+      return this.getEntityTexture((EntityPainting)par1);
+   }
+
+   @Override
+   public void doRender(Entity par1, double par2, double par3, double par4, float par5, float par6) {
+      this.doRender((EntityPainting)par1, par2, par3, par4, par5, par6);
+   }
+}

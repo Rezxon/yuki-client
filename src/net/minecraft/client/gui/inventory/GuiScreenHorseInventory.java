@@ -1,0 +1,70 @@
+package net.minecraft.client.gui.inventory;
+
+import net.minecraft.client.resources.I18n;
+import net.minecraft.entity.passive.EntityHorse;
+import net.minecraft.inventory.ContainerHorseInventory;
+import net.minecraft.inventory.IInventory;
+import net.minecraft.util.ResourceLocation;
+import org.lwjgl.opengl.GL11;
+
+public class GuiScreenHorseInventory extends GuiContainer {
+   private static final ResourceLocation horseGuiTextures = new ResourceLocation("textures/gui/container/horse.png");
+   private IInventory field_147030_v;
+   private IInventory field_147029_w;
+   private EntityHorse field_147034_x;
+   private float field_147033_y;
+   private float field_147032_z;
+
+   public GuiScreenHorseInventory(IInventory par1, IInventory par2, EntityHorse par3) {
+      super(new ContainerHorseInventory(par1, par2, par3));
+      this.field_147030_v = par1;
+      this.field_147029_w = par2;
+      this.field_147034_x = par3;
+      this.allowUserInput = false;
+   }
+
+   @Override
+   public void drawGuiContainerForegroundLayer(int mouseX, int mouseY) {
+      this.fontRendererObj
+         .drawString(
+            this.field_147029_w.isCustomInventoryName() ? this.field_147029_w.getInventoryName() : I18n.format(this.field_147029_w.getInventoryName()),
+            8,
+            6,
+            4210752
+         );
+      this.fontRendererObj
+         .drawString(
+            this.field_147030_v.isCustomInventoryName() ? this.field_147030_v.getInventoryName() : I18n.format(this.field_147030_v.getInventoryName()),
+            8,
+            this.ySize - 96 + 2,
+            4210752
+         );
+   }
+
+   @Override
+   public void drawGuiContainerBackgroundLayer(float partialTicks, int mouseX, int mouseY) {
+      GL11.glColor4f(1.0F, 1.0F, 1.0F, 1.0F);
+      this.mc.getTextureManager().bindTexture(horseGuiTextures);
+      int var4 = (this.width - this.xSize) / 2;
+      int var5 = (this.height - this.ySize) / 2;
+      method_209(var4, var5, 0, 0, this.xSize, this.ySize);
+      if (this.field_147034_x.isChested()) {
+         method_209(var4 + 79, var5 + 17, 0, this.ySize, 90, 54);
+      }
+
+      if (this.field_147034_x.canWearArmor()) {
+         method_209(var4 + 7, var5 + 35, 0, this.ySize + 54, 18, 18);
+      }
+
+      GuiInventory.drawEntityOnScreen(
+         var4 + 51, var5 + 60, 17, (float)(var4 + 51) - this.field_147033_y, (float)(var5 + 75 - 50) - this.field_147032_z, this.field_147034_x
+      );
+   }
+
+   @Override
+   public void drawScreen(int mouseX, int mouseY, float partialTicks) {
+      this.field_147033_y = (float)mouseX;
+      this.field_147032_z = (float)mouseY;
+      super.drawScreen(mouseX, mouseY, partialTicks);
+   }
+}

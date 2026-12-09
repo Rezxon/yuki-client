@@ -1,0 +1,28 @@
+package net.minecraft.world;
+
+import net.minecraft.nbt.NBTTagCompound;
+
+public abstract class WorldSavedData {
+   public final String mapName;
+   private boolean dirty;
+
+   public WorldSavedData(String par1) {
+      this.mapName = par1;
+   }
+
+   public abstract void readFromNBT(NBTTagCompound var1);
+
+   public abstract void writeToNBT(NBTTagCompound var1);
+
+   public void markDirty() {
+      this.setDirty(true);
+   }
+
+   public void setDirty(boolean par1) {
+      this.dirty = par1;
+   }
+
+   public boolean isDirty() {
+      return this.dirty;
+   }
+}
