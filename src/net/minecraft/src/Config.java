@@ -1262,20 +1262,6 @@ public class Config {
    }
 
    public static void checkDisplaySettings() {
-      // SDL GPU owns the window and has no LWJGL2 GL context to recreate. The
-      // launcher sets this property for Vulkan launches (and the in-game switch
-      // latches the Angelica config); recreating the display here would destroy
-      // the SDL window and silently fall back to OpenGL.
-      boolean sdlGpuRequested = Boolean.parseBoolean(System.getProperty("angelica.sdlgpu.enable", "false"));
-      if (!sdlGpuRequested) {
-         try {
-            sdlGpuRequested = com.cheatbreaker.client.custom.AngelicaRendererIntegration.isSdlGpuRequested();
-         } catch (Throwable ignored) {
-         }
-      }
-      if (sdlGpuRequested) {
-         return;
-      }
       int var0 = getAntialiasingLevel();
       if (var0 > 0) {
          DisplayMode var1 = Display.getDisplayMode();

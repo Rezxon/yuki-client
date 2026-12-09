@@ -239,6 +239,18 @@ public final class BetterFastRender {
          return false;
       }
 
+      boolean atMax;
+      try {
+         atMax = !var0.isFramerateLimitBelowMax();
+      } catch (Throwable var4b) {
+         atMax = false;
+      }
+
+      if (atMax) {
+         capOwner = "unlimited";
+         return false;
+      }
+
       capOwner = Integer.toString(var1);
       return true;
    }

@@ -2372,7 +2372,7 @@ public class GameSettings {
       }
 
       try {
-         com.cheatbreaker.client.custom.AngelicaRendererIntegration.setVSyncEnabledIfOpenGL(this.enableVsync);
+         Display.setVSyncEnabled(this.enableVsync);
       } catch (Throwable t) {
          // Never let a driver/context failure rewrite or abort the configured setting.
          // The software pacing fallback in BetterFastRender still enforces the cadence.

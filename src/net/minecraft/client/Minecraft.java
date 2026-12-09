@@ -461,7 +461,7 @@ public class Minecraft implements IPlayerUsage {
          }
 
          if (this.gameSettings != null) {
-            com.cheatbreaker.client.custom.AngelicaRendererIntegration.setVSyncEnabledIfOpenGL(this.gameSettings.enableVsync);
+            Display.setVSyncEnabled(this.gameSettings.enableVsync);
          }
 
          this.resetSize();
@@ -541,33 +541,6 @@ public class Minecraft implements IPlayerUsage {
    }
 
    private void startGame() throws LWJGLException {
-      // The launcher writes -Dangelica.sdlgpu.enable; the in-game switch also
-      // latches the Angelica config. Read both so a Vulkan launch is recognised
-      // even when it came from the in-game renderer setting.
-      boolean sdlGpuRequested = Boolean.parseBoolean(System.getProperty("angelica.sdlgpu.enable", "false"));
-      if (!sdlGpuRequested) {
-         try {
-            sdlGpuRequested = com.cheatbreaker.client.custom.AngelicaRendererIntegration.isSdlGpuRequested();
-         } catch (Throwable ignored) {
-         }
-      }
-
-      // LWJGL3ify initializes SDL from Display.create(), but GameSettings loads
-      // options first and updateVSync() calls Display.setVSyncEnabled(). That
-      // call fails with "Video subsystem has not been initialized" unless SDL
-      // is brought up before options are read. Sys.initialize() is idempotent,
-      // and Display.create() still performs the actual window creation later.
-      try {
-         com.cheatbreaker.client.custom.AngelicaRendererIntegration.initializeSdlVideo();
-      } catch (Throwable t) {
-         if (sdlGpuRequested) {
-            LWJGLException failure = new LWJGLException("Vulkan requested but SDL video initialization failed: " + t);
-            failure.initCause(t);
-            throw failure;
-         }
-         System.err.println("[YukiRenderer] SDL video pre-initialization failed: " + t);
-      }
-
       this.gameSettings = new GameSettings(this, this.mcDataDir);
       if (this.gameSettings.field_258 > 0 && this.gameSettings.field_257 > 0) {
          this.field_739 = this.gameSettings.field_257;
@@ -639,26 +612,9 @@ public class Minecraft implements IPlayerUsage {
       }
 
       try {
-         // Angelica overwrites this method for the GL context and injects the SDL
-         // GPU window at its head, so it must be the single window entry point.
          ForgeHooksClient.createDisplay();
-         if (sdlGpuRequested && !com.cheatbreaker.client.custom.AngelicaRendererIntegration.isVulkanPresentationActive()) {
-            // Angelica's injector falls through to a GL window when the SDL
-            // device/window/presenter path fails. Vulkan was selected explicitly,
-            // so report the real failure instead of pretending OpenGL was intended.
-            throw new LWJGLException(
-               "Vulkan requested but SDL GPU presentation is not active: "
-                  + com.cheatbreaker.client.custom.AngelicaRendererIntegration.getFallbackReason());
-         } else if (sdlGpuRequested) {
-            com.cheatbreaker.client.custom.AngelicaRendererIntegration.logPresentationConfirmed();
-         }
       } catch (LWJGLException var7) {
          logger.error("Couldn't create the game window", var7);
-
-         if (sdlGpuRequested) {
-            System.err.println("[YukiRenderer] Vulkan window creation failed; refusing the OpenGL fallback: " + var7);
-            throw var7;
-         }
 
          try {
             Thread.sleep(1000L);
@@ -681,7 +637,7 @@ public class Minecraft implements IPlayerUsage {
       // (136x120), which is the real cause of the "tiny window / world squeezed
       // into the bottom-left corner" bug. Resizing it after creation works, so
       // restore the configured resolution once, then trust the real window size.
-      if (!this.fullscreen && !sdlGpuRequested) {
+      if (!this.fullscreen) {
          try {
             logger.info("[YUKI] window after create: " + Display.getWidth() + "x" + Display.getHeight());
             if (Display.getWidth() < 320 || Display.getHeight() < 240) {
@@ -692,7 +648,7 @@ public class Minecraft implements IPlayerUsage {
          } catch (Throwable bfrResize) {
             logger.warn("Couldn't restore the window size", bfrResize);
          }
-      } else if (this.exclusiveFullscreen && !sdlGpuRequested) {
+      } else if (this.exclusiveFullscreen) {
          // Re-apply exclusive fullscreen after the native window exists. Some
          // LWJGL 2 builds only honour Display.setFullscreen() after Display.create().
          try {
@@ -712,7 +668,7 @@ public class Minecraft implements IPlayerUsage {
          } catch (Throwable bfrFullscreen) {
             logger.warn("Couldn't apply exclusive fullscreen", bfrFullscreen);
          }
-      } else if (!sdlGpuRequested) {
+      } else {
          // LWJGL ignores part of the pre-create geometry on Windows, so pin the
          // borderless window to the desktop once it actually exists. Re-reading the
          // real window size here is what keeps the framebuffer, the GL viewport and
@@ -851,7 +807,7 @@ public class Minecraft implements IPlayerUsage {
       }
 
       try {
-         com.cheatbreaker.client.custom.AngelicaRendererIntegration.setVSyncEnabledIfOpenGL(this.gameSettings.enableVsync);
+         Display.setVSyncEnabled(this.gameSettings.enableVsync);
       } catch (OpenGLException var4) {
          // A driver that rejects wglSwapIntervalEXT must not rewrite the user's setting.
          // BetterFastRender.vanillaVsyncGuard falls back to software pacing at the monitor
@@ -1110,7 +1066,6 @@ public class Minecraft implements IPlayerUsage {
 
          this.mcSoundHandler.unloadSounds();
       } finally {
-         com.cheatbreaker.client.custom.AngelicaRendererIntegration.shutdownFrameHooks();
          Display.destroy();
          if (!this.hasCrashed) {
             System.exit(0);
@@ -1168,8 +1123,6 @@ public class Minecraft implements IPlayerUsage {
    }
 
    private void runGameLoop() {
-      // Non-Forge launch: Angelica's frame lifecycle mixin is not loaded.
-      com.cheatbreaker.client.custom.AngelicaRendererIntegration.bootstrapFirstFrame();
       HitFix.beforeFrame(this);
       try { com.cheatbreaker.client.custom.opt.OptHooks.beginFrame(); } catch (Throwable ignored) {}
       this.mcProfiler.startSection("root");
@@ -1300,17 +1253,10 @@ public class Minecraft implements IPlayerUsage {
       }
 
       BetterFastRender.endFrame();
-      // One-shot, Client-thread verification that the real presentation path
-      // completed a frame (SDL GPU device + claimed window + presenter).
-      try { com.cheatbreaker.client.custom.AngelicaRendererIntegration.logPostInitStatus(); } catch (Throwable ignored) {}
    }
 
    public void resetSize() {
-      // Angelica's Forge mixin wraps Display.update() with frameEnd/frameBegin.
-      // Do the same here so SDL GPU advances its frame/pool lifecycle.
-      com.cheatbreaker.client.custom.AngelicaRendererIntegration.frameEnd();
       Display.update();
-      com.cheatbreaker.client.custom.AngelicaRendererIntegration.frameBegin();
       int var1 = this.field_739;
       int var2 = this.field_740;
       // Always read the physical pixel size from LWJGL. Fractional DPI scaling and

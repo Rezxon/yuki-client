@@ -359,7 +359,7 @@ public class GuiMainMenu extends GuiScreen implements GuiYesNoCallback {
       // showing the previous frame. Use the normal menu backdrop there instead; a real OpenGL
       // context keeps the vanilla panorama.
       if (com.cheatbreaker.client.custom.AngelicaRendererIntegration.isAstatineActive()) {
-         this.renderBackground(0);
+         com.cheatbreaker.client.custom.AngelicaRendererIntegration.drawMenuBackdrop(this.width, this.height);
          return;
       }
       this.mc.getFramebuffer().unbindFramebuffer();

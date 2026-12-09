@@ -383,6 +383,10 @@ public class MainMenuBase extends AbstractGui {
    }
 
    private void renderSkybox(int var1, int var2, float var3) {
+      if (com.cheatbreaker.client.custom.AngelicaRendererIntegration.isAstatineActive()) {
+         com.cheatbreaker.client.custom.AngelicaRendererIntegration.drawMenuBackdrop(this.width, this.height);
+         return;
+      }
       this.mc.getFramebuffer().unbindFramebuffer();
       GL11.glViewport(0, 0, 256, 256);
       this.drawPanorama(var1, var2, var3);
