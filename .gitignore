@@ -1,0 +1,7 @@
+*.jar
+*.zip
+classes*/
+build/classes/
+build/sources.txt
+build/*.jar
+reports/
