@@ -102,7 +102,14 @@ public final class CullingAngelica {
 
    private static Path optionsPath() throws Exception {
       Class<?> minecraftClass = Class.forName("net.minecraft.client.Minecraft");
-      Object minecraft = minecraftClass.getMethod("getMinecraft").invoke(null);
+      // MCP names the singleton getMinecraft(); the Fabric/named runtime remaps it to
+      // getInstance(). Try the build's own name first so this works in both clients.
+      Object minecraft;
+      try {
+         minecraft = minecraftClass.getMethod("getMinecraft").invoke(null);
+      } catch (NoSuchMethodException named) {
+         minecraft = minecraftClass.getMethod("getInstance").invoke(null);
+      }
       File mcDir = (File)minecraftClass.getField("mcDataDir").get(minecraft);
       File dir = new File(mcDir, "config");
       if (!dir.isDirectory() && !dir.mkdirs() && !dir.isDirectory()) {

@@ -195,7 +195,10 @@ public class GlobalSettings {
       this.customFPSLimit = new Setting(this.settingsList, "Maximum FPS").method_467(5, 1000).setValue(390);
       this.limitWhenUnfocused = new Setting(this.settingsList, "Limit When Game is Unfocused").setValue(false);
       this.unfocusedFPS = new Setting(this.settingsList, "Unfocused FPS").method_467(15, 390).setValue(60);
-      this.mainMenuFPS = new Setting(this.settingsList, "Main Menu FPS").method_467(30, 500).setValue(90);
+      // Performance build: the main menu is a real rendered scene (skybox/backdrop) and
+      // holding it at 90 FPS makes the client look slow before a match. 500 is the
+      // slider maximum, so a fresh profile runs the menu as fast as the renderer can.
+      this.mainMenuFPS = new Setting(this.settingsList, "Main Menu FPS").method_467(30, 500).setValue(500);
       this.label3 = new Setting(this.settingsList, "label").setValue("Team View Settings");
       this.enableTeamView = new Setting(this.settingsList, "Enable Team View").setValue(true);
       this.showOffScreenMarker = new Setting(this.settingsList, "Show off-screen marker").setValue(true);
